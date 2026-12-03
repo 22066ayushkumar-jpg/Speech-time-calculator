@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8f7" id="themeColorMeta">
+  <title>Redezeit-Timer — kostenloser Online-Timer mit Grün-, Gelb- und Rot-Signalen</title>
+  <meta name="description" content="Kostenloser Redezeit-Timer für Reden, Präsentationen und Toastmasters. Fügen Sie Ihr Skript ein, erhalten Sie Ihre Zeit, stellen Sie Grün-, Gelb- und Rot-Signale ein, teilen Sie Ihre Rede in Teile und protokollieren Sie jeden Übungsdurchlauf. Keine Anmeldung, keine Aufzeichnung.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://speechtimercalculator.com/de/tools/speech-timer/">
+  <link rel="alternate" hreflang="en" href="https://speechtimercalculator.com/tools/speech-timer/">
+<link rel="alternate" hreflang="hi" href="https://speechtimercalculator.com/hi/tools/speech-timer/">
+<link rel="alternate" hreflang="de" href="https://speechtimercalculator.com/de/tools/speech-timer/">
+<link rel="alternate" hreflang="es" href="https://speechtimercalculator.com/es/tools/speech-timer/">
+<link rel="alternate" hreflang="pt" href="https://speechtimercalculator.com/pt/tools/speech-timer/">
+  <link rel="alternate" hreflang="x-default" href="https://speechtimercalculator.com/tools/speech-timer/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://speechtimercalculator.com/de/tools/speech-timer/">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="Speech Time Calculator">
+  <meta property="og:title" content="Redezeit-Timer — kostenloser Online-Timer mit Grün-, Gelb- und Rot-Signalen">
+  <meta property="og:description" content="Skript einfügen, Signale einstellen und gegen die Uhr üben. Kostenlos, privat, ohne Anmeldung.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Redezeit-Timer — kostenloser Online-Timer mit Grün-, Gelb- und Rot-Signalen">
+  <meta name="twitter:description" content="Skript einfügen, Signale einstellen und gegen die Uhr üben. Kostenlos, privat, ohne Anmeldung.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script>try{if(localStorage.getItem('stc-theme')==='dark'||(!localStorage.getItem('stc-theme')&&matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.dataset.theme='dark';document.documentElement.style.colorScheme='dark';document.querySelector('#themeColorMeta').content='#000000'}}catch{}</script>
+  <link rel="stylesheet" href="/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://speechtimercalculator.com/de/tools/speech-timer/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Speech Time Calculator",
+          "item": "https://speechtimercalculator.com/de/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tools",
+          "item": "https://speechtimercalculator.com/de/tools/speech-timer/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Redezeit-Timer"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://speechtimercalculator.com/de/tools/speech-timer/",
+      "url": "https://speechtimercalculator.com/de/tools/speech-timer/",
+      "name": "Redezeit-Timer — kostenloser Online-Timer mit Grün-, Gelb- und Rot-Signalen",
+      "breadcrumb": {
+        "@id": "https://speechtimercalculator.com/de/tools/speech-timer/#breadcrumb"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://speechtimercalculator.com/de/tools/speech-timer/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Wie messe ich eine Rede?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Stellen Sie das rote Signal auf Ihre Zeitgrenze, drücken Sie Start und sprechen Sie laut. Halten Sie an, wenn Sie fertig sind, und vergleichen Sie die beiden Zahlen. Machen Sie es dreimal. Der dritte Lauf kommt dem nahe, was am Tag selbst passiert, denn die ersten beiden sind noch halb Gedächtnistest."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was bedeuten die grünen, gelben und roten Signale?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sie stammen von Toastmasters, wo ein Zeitnehmer dem Redner farbige Karten zeigt, statt Zeiten auszurufen. Grün heißt: Die Mindestzeit ist erreicht, Sie dürfen enden. Gelb heißt: Sie sind im letzten Teil Ihres Slots und sollten zum Ende kommen. Rot heißt: Die Zeit ist um. Für eine Rede von 5 bis 7 Minuten sind die Signale Grün bei 5:00, Gelb bei 6:00 und Rot bei 7:00."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie viele Wörter passen in eine 5-minütige Rede?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Etwa 650 Wörter bei einem durchschnittlichen Tempo von 130 Wörtern pro Minute. Bei ruhigen 110 Wörtern pro Minute sind es 550 Wörter, bei flotten 150 sind es 750. Pausen, Folien und Lachen kosten alle Zeit, also ist ein kluges Ziel für einen 5-Minuten-Slot ein Skript von etwa 600 Wörtern."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich mehrere Redner oder die Teile eines langen Vortrags messen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Schalten Sie „Meine Rede in Teile teilen“ ein, geben Sie jedem Teil einen Namen und eine Zeit, dann drücken Sie Start. Der Timer zeigt, in welchem Teil Sie sind und wie viel Zeit er noch hat, und die Taste Nächster Teil bringt Sie weiter, wenn ein Abschnitt früh endet. Das klappt gut für Panels, Klassen und lange Präsentationen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zeichnet dieser Redezeit-Timer meine Stimme auf?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Er misst nur Zeit. Nichts wird aufgezeichnet, nichts wird hochgeladen, und Ihr Skript verlässt nie Ihren Browser. Schließen Sie den Tab, und es ist weg."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie kann ich eine Rede kostenlos online üben?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sie sind schon am richtigen Ort. Fügen Sie Ihr Skript für die Schätzung ein, stellen Sie Ihre Signale und lassen Sie den Timer laufen, während Sie laut sprechen. Protokollieren Sie jeden Lauf und sehen Sie zu, wie der Abstand zwischen Ihrem Ziel und Ihrer echten Zeit schrumpft. Es kostet nichts und braucht kein Konto."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie finde ich mein eigenes Sprechtempo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fügen Sie Ihr Skript ein, starten Sie dann den Timer und sprechen Sie die ganze Rede laut. Drücken Sie am Ende auf Beenden. Die Seite teilt Ihre Wörter durch Ihre Zeit und zeigt Ihr wahres Tempo in Wörtern pro Minute. Die meisten sind überrascht: Nervosität treibt ein ruhiges 130 oft auf 150 oder mehr."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+.tt-stage{border-radius:14px;padding:22px 16px;text-align:center;transition:background .4s ease;margin:14px 0}
+.tt-stage-ready{background:#eef1ee}
+.tt-stage-green{background:#e8f3e8}
+.tt-stage-green-on{background:#cdeacd}
+.tt-stage-amber{background:#fdf0cd}
+.tt-stage-red-soon{background:#fbd9a8}
+.tt-stage-red{background:#f6c1c1}
+.tt-clock{font-size:clamp(56px,14vw,104px);font-weight:800;line-height:1.05;font-variant-numeric:tabular-nums}
+.tt-status{font-size:1.15rem;font-weight:700;margin-top:4px}
+.tt-meta{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-top:6px;font-size:.95rem}
+.tt-bar-wrap{height:10px;background:rgba(0,0,0,.12);border-radius:6px;overflow:hidden;margin:14px auto 4px;max-width:520px}
+.tt-bar{height:100%;width:0;background:#2e7d32;transition:width .25s linear}
+.tt-presets{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.tt-presets button,.tt-controls button{cursor:pointer}
+.tt-controls{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:12px 0}
+.tt-controls .stc-button-primary{font-size:1.1rem;padding:12px 28px}
+.tt-signals{display:flex;gap:12px;flex-wrap:wrap}
+.tt-signals label{display:flex;flex-direction:column;gap:4px;font-size:.9rem}
+.tt-signals input{width:90px}
+.tt-part-row{display:flex;gap:8px;margin:6px 0;flex-wrap:wrap}
+.tt-part-row input[type=text]{flex:1;min-width:140px}
+.tt-part-row input[type=number]{width:90px}
+.tt-tool:fullscreen{background:#fff;padding:18px;overflow:auto}
+.tt-tool:fullscreen .tt-clock{font-size:clamp(90px,22vw,190px)}
+html[data-theme="dark"] .tt-tool:fullscreen{background:#111}
+</style>
+</head>
+
+<body class="stc-app">
+  <header class="stc-header">
+    <a class="stc-brand" href="/de/" aria-label="Redezeit-Rechner Startseite"><span class="stc-brand-mark" aria-hidden="true">S</span><span>speechtimercalculator<span class="stc-brand-light">.com</span></span></a>
+    <div class="stc-header-actions"><details class="stc-lang-menu"><summary aria-label="Sprache"><span aria-hidden="true">🌐</span> DE <span class="stc-lang-arrow" aria-hidden="true">▾</span></summary><div class="stc-lang-list"><a href="/tools/speech-timer/">English</a><a href="/hi/tools/speech-timer/">हिन्दी</a><a href="/de/tools/speech-timer/" aria-current="true">Deutsch</a><a href="/es/tools/speech-timer/">Español</a><a href="/pt/tools/speech-timer/">Português</a></div></details><button class="stc-theme-toggle" id="themeToggle" type="button" aria-label="Zum dunklen Modus" aria-pressed="false"><span class="stc-theme-icon" aria-hidden="true">☾</span><span class="stc-theme-label">Dunkel</span></button></div>
+  </header>
+
+  <main class="stc-page">
+    <nav class="stc-breadcrumb" aria-label="Breadcrumb"><a href="/de/">Start</a><span aria-hidden="true">/</span><a href="/de/">Tools</a><span aria-hidden="true">/</span><span aria-current="page">Redezeit-Timer</span></nav>
+    <h1 id="page-title">Redezeit-Timer</h1>
+    <p class="stc-updated">Speech Time Calculator · Kostenlos · 100 % privat · Keine Anmeldung</p>
+
+    <section class="stc-page-card stc-silo-answer" aria-labelledby="answer-heading">
+      <h2 id="answer-heading">Die kurze Antwort</h2>
+      <p>Stellen Sie Ihre Zielzeit ein, drücken Sie Start und sprechen Sie. Der Bildschirm bleibt ruhig, solange Sie Zeit haben, wird <strong>grün</strong>, wenn Sie Ihr Minimum erreichen, <strong>gelb</strong>, wenn Sie zum Ende kommen sollten, und <strong>rot</strong>, wenn Ihre Zeit um ist. Wenn Sie überziehen, zählt er weiter, damit Sie genau sehen, wie weit Sie darüber liegen.</p>
+      <p>Sie können auch zuerst Ihr ganzes Skript einfügen. Der Timer zählt Ihre Wörter, berechnet Ihre Redezeit in Ihrem Tempo und stellt die Signale für Sie ein. Nichts wird aufgezeichnet, und nichts verlässt Ihren Browser.</p>
+    </section>
+
+    <section class="stc-card stc-silo-calc tt-tool" id="ttTool" aria-labelledby="tool-heading">
+      <div class="stc-card-heading"><h2 id="tool-heading">Redezeit-Timer</h2><span class="stc-private-tag"><span aria-hidden="true">●</span> Läuft in Ihrem Browser</span></div>
+
+      <label class="stc-silo-field" for="ttText"><span>Ihre Rede (optional) — einfügen, um den Timer aus Ihren Wörtern zu stellen</span></label>
+      <textarea id="ttText" rows="5" style="width:100%" placeholder="Fügen Sie hier Ihre Rede ein…"></textarea>
+      <p class="stc-silo-readout"><span id="ttCountOut">0 Wörter · 0 Zeichen</span></p>
+      <div class="stc-silo-calc-grid">
+        <label class="stc-silo-field" for="ttWpm"><span>Ihr Tempo: <output id="ttWpmOut" for="ttWpm">130 WPM</output></span><input class="stc-range" id="ttWpm" type="range" min="100" max="180" step="5" value="130"></label>
+        <div class="stc-silo-field"><span>Geschätzte Redezeit</span><strong class="stc-silo-budget" id="ttEstOut">0:00</strong></div>
+      </div>
+      <p><button type="button" class="stc-button stc-button-soft" id="ttUseBtn">Timer aus meinem Skript stellen</button></p>
+
+      <h3>Schnellauswahl</h3>
+      <div class="tt-presets"><button type="button" class="stc-button stc-button-soft" data-preset="60,90,120">Table Topics · 1–2 Min.</button><button type="button" class="stc-button stc-button-soft" data-preset="150,170,180">3 Minuten</button><button type="button" class="stc-button stc-button-soft" data-preset="240,270,300">5 Minuten</button><button type="button" class="stc-button stc-button-soft" data-preset="300,360,420">Toastmasters · 5–7 Min.</button><button type="button" class="stc-button stc-button-soft" data-preset="540,570,600">10 Minuten</button><button type="button" class="stc-button stc-button-soft" data-preset="1020,1050,1080">TED · 18 Min.</button></div>
+      <div class="stc-silo-calc-grid">
+        <label class="stc-silo-field" for="ttMin"><span>Minuten</span><input type="number" id="ttMin" min="0" max="600" value="5"></label>
+        <label class="stc-silo-field" for="ttSec"><span>Sekunden</span><input type="number" id="ttSec" min="0" max="59" value="0"></label>
+        <p><button type="button" class="stc-button stc-button-soft" id="ttCustomBtn">Zeit einstellen</button></p>
+      </div>
+
+      <h3>Ihre Signale (Minute:Sekunde)</h3>
+      <div class="tt-signals">
+        <label>Grün bei <input type="text" id="ttGreen" value="5:00" inputmode="numeric"></label>
+        <label>Gelb bei <input type="text" id="ttYellow" value="6:00" inputmode="numeric"></label>
+        <label>Rot bei <input type="text" id="ttRed" value="7:00" inputmode="numeric"></label>
+      </div>
+      <p class="stc-silo-readout">Grün bedeutet: Die Mindestzeit ist erreicht. Gelb bedeutet: Fangen Sie an, zum Ende zu kommen. Rot ist Ihre harte Grenze. Sie können jedes Signal ändern.</p>
+
+      <p><label><input type="checkbox" id="ttPartsOn"> Meine Rede in Teile teilen (für ein Panel oder eine Rede mit Abschnitten)</label></p>
+      <div id="ttPartsWrap" style="display:none">
+        <div id="ttPartsRows"><div class="tt-part-row"><input type="text" class="tt-part-name" placeholder="Name des Teils, z. B. Eröffnung" aria-label="Name des Teils, z. B. Eröffnung"><input type="number" class="tt-part-min" min="0" step="0.5" placeholder="Minuten" aria-label="Minuten"></div><div class="tt-part-row"><input type="text" class="tt-part-name" placeholder="Name des Teils, z. B. Eröffnung" aria-label="Name des Teils, z. B. Eröffnung"><input type="number" class="tt-part-min" min="0" step="0.5" placeholder="Minuten" aria-label="Minuten"></div></div>
+        <p><button type="button" class="stc-button stc-button-soft" id="ttAddPart">Teil hinzufügen</button>
+        <button type="button" class="stc-button stc-button-soft" id="ttNextPart">Nächster Teil</button></p>
+      </div>
+
+      <div class="tt-stage tt-stage-ready" id="ttStage">
+        <div class="tt-clock" id="ttClock">7:00</div>
+        <div class="tt-status" id="ttStatus">Bereit</div>
+        <div class="tt-meta"><span>Vergangen: <strong id="ttElapsed">0:00</strong></span><span>Ziel: <strong id="ttTargetOut">7:00</strong></span><span id="ttPartInfo" style="display:none"></span></div>
+        <div class="tt-bar-wrap"><div class="tt-bar" id="ttBar"></div></div>
+      </div>
+
+      <div class="tt-controls">
+        <button type="button" class="stc-button stc-button-primary" id="ttStartPause">Start</button>
+        <button type="button" class="stc-button stc-button-outline" id="ttReset">Zurücksetzen</button>
+        <button type="button" class="stc-button stc-button-outline" id="ttFinish">Beenden & Lauf speichern</button>
+        <button type="button" class="stc-button stc-button-outline" id="ttFull">Vollbild</button>
+      </div>
+      <p class="stc-silo-readout"><label><input type="checkbox" id="ttSound"> Bei jedem Signal einen Ton spielen</label> · <label><input type="checkbox" id="ttAwake" checked> Bildschirm wach halten</label></p>
+      <p class="stc-silo-readout">Tastatur: Leertaste = Start oder Pause · F = Vollbild · R = Zurücksetzen. Beim Tippen pausieren die Kürzel.</p>
+      <p class="stc-silo-budget" id="ttPaceOut" style="display:none"></p>
+
+      <h3>Übungsprotokoll</h3>
+      <div class="stc-table-wrap"><table class="stc-reference-table stc-silo-table-el"><thead><tr><th scope="col">#</th><th scope="col">Ziel</th><th scope="col">Tatsächlich</th><th scope="col">Ergebnis</th></tr></thead><tbody id="ttLogBody"></tbody></table></div>
+      <p id="ttLogEmpty">Noch keine Läufe. Drücken Sie am Ende einer Übung auf Beenden, und Ihr Lauf erscheint hier.</p>
+      <p><button type="button" class="stc-button stc-button-soft" id="ttClearLog">Protokoll löschen</button></p>
+    </section>
+
+    <section class="stc-silo-table stc-silo-matrix" aria-labelledby="table-heading">
+      <h2 id="table-heading">Wie viele Wörter passen in jede Redelänge?</h2>
+      <div class="stc-table-wrap"><table class="stc-reference-table stc-silo-table-el"><thead><tr><th scope="col">Redelänge</th><th scope="col">110 WPM</th><th scope="col">130 WPM</th><th scope="col">150 WPM</th><th scope="col">170 WPM</th></tr></thead>
+<tbody>
+<tr><th scope="row">1 Minuten</th><td>110 Wörter</td><td><strong>130 Wörter</strong></td><td>150 Wörter</td><td>170 Wörter</td></tr>
+<tr><th scope="row">2 Minuten</th><td>220 Wörter</td><td><strong>260 Wörter</strong></td><td>300 Wörter</td><td>340 Wörter</td></tr>
+<tr><th scope="row">3 Minuten</th><td>330 Wörter</td><td><strong>390 Wörter</strong></td><td>450 Wörter</td><td>510 Wörter</td></tr>
+<tr><th scope="row">5 Minuten</th><td>550 Wörter</td><td><strong>650 Wörter</strong></td><td>750 Wörter</td><td>850 Wörter</td></tr>
+<tr><th scope="row">7 Minuten</th><td>770 Wörter</td><td><strong>910 Wörter</strong></td><td>1050 Wörter</td><td>1190 Wörter</td></tr>
+<tr><th scope="row">10 Minuten</th><td>1100 Wörter</td><td><strong>1300 Wörter</strong></td><td>1500 Wörter</td><td>1700 Wörter</td></tr>
+<tr><th scope="row">15 Minuten</th><td>1650 Wörter</td><td><strong>1950 Wörter</strong></td><td>2250 Wörter</td><td>2550 Wörter</td></tr>
+<tr><th scope="row">18 Minuten</th><td>1980 Wörter</td><td><strong>2340 Wörter</strong></td><td>2700 Wörter</td><td>3060 Wörter</td></tr>
+<tr><th scope="row">20 Minuten</th><td>2200 Wörter</td><td><strong>2600 Wörter</strong></td><td>3000 Wörter</td><td>3400 Wörter</td></tr>
+</tbody></table></div>
+      <p class="stc-silo-footnote">Die Wortzahlen sind Minuten × Tempo. Die meisten Redner liegen zwischen 110 und 170 Wörtern pro Minute. Für eine Rede ist 130 ein sicherer Start: klar, ruhig und leicht zu folgen.</p>
+    </section>
+
+    <section class="stc-page-card stc-silo-tips" aria-labelledby="how-heading">
+      <h2 id="how-heading">So messen Sie eine Rede</h2>
+      <ol>
+<li><strong>Beginnen Sie mit Ihrer Zeitgrenze, nicht mit Ihrem Entwurf.</strong> Wenn Ihr Slot 5 Minuten beträgt, stellen Sie das rote Signal auf 5:00 und planen Sie, etwas davor zu enden.</li>
+<li><strong>Fügen Sie Ihr Skript ein.</strong> Wortzahl und Ihr Tempo geben Ihnen eine ehrliche Schätzung, bevor Sie ein Wort laut sagen.</li>
+<li><strong>Sprechen Sie jedes Mal laut.</strong> Stilles Lesen ist viel schneller als Sprechen. Ein Skript, das auf dem Papier kurz wirkt, kann im Raum lang laufen.</li>
+<li><strong>Sehen Sie auf die Farben, nicht auf die Uhr.</strong> Grün heißt: Sie dürfen aufhören. Gelb heißt: Landen Sie das Flugzeug. Rot heißt: Hören Sie auf zu reden und lächeln Sie.</li>
+<li><strong>Protokollieren Sie jeden Lauf.</strong> Drei Läufe gegen die Uhr sagen Ihnen mehr als zehn stille Durchläufe. Kürzen Sie in der Mitte, und behalten Sie Ihre Eröffnung und Ihren Schlusssatz.</li>
+      </ol>
+    </section>
+
+    <section class="stc-page-card stc-silo-tips" aria-labelledby="why-heading">
+      <h2 id="why-heading">Warum dies der beste kostenlose Redezeit-Timer ist</h2>
+      <ul>
+<li><strong>Skript und Timer an einem Ort.</strong> Die meisten Timer zählen nur herunter. Dieser liest zuerst Ihr Skript, schätzt Ihre Zeit und stellt Ihre Signale aus Ihren eigenen Wörtern.</li>
+<li><strong>Echte Toastmasters-Signale.</strong> Grün, Gelb und Rot, zu den Zeiten, die Sie wählen — mit fertigen Voreinstellungen für Table Topics und Reden von 5–7 Minuten.</li>
+<li><strong>Teile-Modus für Panels und lange Vorträge.</strong> Teilen Sie den Vortrag in benannte Teile mit je einer Zeit, und gehen Sie mit einem Tippen weiter. Die meisten kostenlosen Timer können das gar nicht.</li>
+<li><strong>Ein Übungsprotokoll, das Ihr echtes Tempo zeigt.</strong> Beenden Sie einen Lauf mit eingefügtem Skript, und die Seite sagt Ihnen, wie schnell Sie wirklich gesprochen haben, in Wörtern pro Minute.</li>
+<li><strong>Gebaut für die Bühne.</strong> Vollbild-Farben, die man quer durch den Raum lesen kann, Tastaturkürzel, ein optionaler Ton bei jedem Signal und ein Bildschirm, der wach bleibt.</li>
+<li><strong>Privat durch Bauart.</strong> Keine Anmeldung, keine Aufzeichnung, keine Uploads. Ihre Wörter bleiben in Ihrem Browser, und der Timer hält die wahre Zeit, auch wenn Sie den Tab wechseln.</li>
+      </ul>
+    </section>
+
+    <section class="stc-silo-related" aria-labelledby="related-heading"><h2 id="related-heading">Verwandte Leitfäden zur Redelänge</h2><ul class="stc-related-list"><li><a href="/de/minutes/5-minute-speech/">5-Minuten-Rede</a><span>650 Wörter</span></li>
+<li><a href="/de/minutes/3-minute-speech/">3-Minuten-Rede</a><span>390 Wörter</span></li>
+<li><a href="/de/words/500-words/">500-Wörter-Rede</a><span>3 Min. 51 Sek.</span></li>
+<li><a href="/de/occasions/best-man-speech/">Trauzeugenrede</a><span>3–5 Min. · 390–650 Wörter</span></li>
+<li><a href="/de/occasions/eulogy-length/">Trauerrede</a><span>3–5 Min. · 390–650 Wörter</span></li>
+<li><a href="/de/">Redezeit-Rechner</a><span>jede Wortzahl</span></li></ul></section>
+
+    <section class="stc-faq stc-silo-faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">Häufige Fragen zum Redezeit-Timer</h2>
+<details open><summary><h3 class="stc-faq-q">Wie messe ich eine Rede?</h3></summary><p>Stellen Sie das rote Signal auf Ihre Zeitgrenze, drücken Sie Start und sprechen Sie laut. Halten Sie an, wenn Sie fertig sind, und vergleichen Sie die beiden Zahlen. Machen Sie es dreimal. Der dritte Lauf kommt dem nahe, was am Tag selbst passiert, denn die ersten beiden sind noch halb Gedächtnistest.</p></details>
+<details open><summary><h3 class="stc-faq-q">Was bedeuten die grünen, gelben und roten Signale?</h3></summary><p>Sie stammen von Toastmasters, wo ein Zeitnehmer dem Redner farbige Karten zeigt, statt Zeiten auszurufen. Grün heißt: Die Mindestzeit ist erreicht, Sie dürfen enden. Gelb heißt: Sie sind im letzten Teil Ihres Slots und sollten zum Ende kommen. Rot heißt: Die Zeit ist um. Für eine Rede von 5 bis 7 Minuten sind die Signale Grün bei 5:00, Gelb bei 6:00 und Rot bei 7:00.</p></details>
+<details open><summary><h3 class="stc-faq-q">Wie viele Wörter passen in eine 5-minütige Rede?</h3></summary><p>Etwa 650 Wörter bei einem durchschnittlichen Tempo von 130 Wörtern pro Minute. Bei ruhigen 110 Wörtern pro Minute sind es 550 Wörter, bei flotten 150 sind es 750. Pausen, Folien und Lachen kosten alle Zeit, also ist ein kluges Ziel für einen 5-Minuten-Slot ein Skript von etwa 600 Wörtern.</p></details>
+<details open><summary><h3 class="stc-faq-q">Kann ich mehrere Redner oder die Teile eines langen Vortrags messen?</h3></summary><p>Ja. Schalten Sie „Meine Rede in Teile teilen“ ein, geben Sie jedem Teil einen Namen und eine Zeit, dann drücken Sie Start. Der Timer zeigt, in welchem Teil Sie sind und wie viel Zeit er noch hat, und die Taste Nächster Teil bringt Sie weiter, wenn ein Abschnitt früh endet. Das klappt gut für Panels, Klassen und lange Präsentationen.</p></details>
+<details open><summary><h3 class="stc-faq-q">Zeichnet dieser Redezeit-Timer meine Stimme auf?</h3></summary><p>Nein. Er misst nur Zeit. Nichts wird aufgezeichnet, nichts wird hochgeladen, und Ihr Skript verlässt nie Ihren Browser. Schließen Sie den Tab, und es ist weg.</p></details>
+<details open><summary><h3 class="stc-faq-q">Wie kann ich eine Rede kostenlos online üben?</h3></summary><p>Sie sind schon am richtigen Ort. Fügen Sie Ihr Skript für die Schätzung ein, stellen Sie Ihre Signale und lassen Sie den Timer laufen, während Sie laut sprechen. Protokollieren Sie jeden Lauf und sehen Sie zu, wie der Abstand zwischen Ihrem Ziel und Ihrer echten Zeit schrumpft. Es kostet nichts und braucht kein Konto.</p></details>
+<details open><summary><h3 class="stc-faq-q">Wie finde ich mein eigenes Sprechtempo?</h3></summary><p>Fügen Sie Ihr Skript ein, starten Sie dann den Timer und sprechen Sie die ganze Rede laut. Drücken Sie am Ende auf Beenden. Die Seite teilt Ihre Wörter durch Ihre Zeit und zeigt Ihr wahres Tempo in Wörtern pro Minute. Die meisten sind überrascht: Nervosität treibt ein ruhiges 130 oft auf 150 oder mehr.</p></details>
+    </section>
+
+    <section class="stc-page-card stc-silo-cta">
+      <h2>Planen Sie die Wörter, dann messen Sie sie</h2>
+      <p>Nicht sicher, wie lang Ihr Entwurf läuft? Der <a href="/de/">Redezeit-Rechner</a> verwandelt jede Wortzahl in Minuten, und der <a href="/de/minutes/5-minute-speech/">Leitfaden zur 5-Minuten-Rede</a> zeigt das Wortbudget für den häufigsten Slot. Alles läuft in Ihrem Browser, und nichts wird hochgeladen.</p>
+    </section>
+</main>
+
+  <footer class="stc-footer"><a class="stc-brand" href="/de/"><span class="stc-brand-mark" aria-hidden="true">S</span><span>speechtimercalculator<span class="stc-brand-light">.com</span></span></a><nav class="stc-footer-links" aria-label="Footer"><a href="/about.html">Über uns</a><a href="/contact.html">Kontakt</a><a href="/terms.html">AGB</a></nav><span>Einfache Timing-Planung für die Wörter, die zählen.</span><a class="stc-footer-top" href="#page-title">Nach oben ↑</a><span class="stc-footer-trust">Erstellt und geprüft von <a href="https://github.com/22066ayushkumar-jpg" rel="me noopener" target="_blank">Chetan Kumar</a> (Digital Tool Architect &amp; Public Speaking Timing Researcher) · Tempo-Benchmarks gegen Standard-Rhetorik und Toastmasters-WPM-Richtlinien verifiziert.</span></footer>
+
+  <script>
+  (function () {
+    var root = document.documentElement;
+    var toggle = document.getElementById('themeToggle');
+    var meta = document.getElementById('themeColorMeta');
+    var labels = {
+  "dark": "Dunkel",
+  "light": "Hell",
+  "ariaDark": "Zum dunklen Modus",
+  "ariaLight": "Zum hellen Modus"
+};
+    function applyTheme(isDark) {
+      root.dataset.theme = isDark ? 'dark' : 'light';
+      root.style.colorScheme = isDark ? 'dark' : 'light';
+      if (meta) meta.content = isDark ? '#000000' : '#f7f8f7';
+      if (!toggle) return;
+      toggle.setAttribute('aria-pressed', String(isDark));
+      toggle.setAttribute('aria-label', isDark ? labels.ariaLight : labels.ariaDark);
+      toggle.querySelector('.stc-theme-icon').textContent = isDark ? '☀' : '☾';
+      toggle.querySelector('.stc-theme-label').textContent = isDark ? labels.light : labels.dark;
+    }
+    applyTheme(root.dataset.theme === 'dark');
+    if (toggle) toggle.addEventListener('click', function () {
+      var isDark = root.dataset.theme !== 'dark';
+      applyTheme(isDark);
+      try { localStorage.setItem('stc-theme', isDark ? 'dark' : 'light'); } catch (e) {}
+    });
+
+    var L10N = {
+  "thousands": ".",
+  "words": "Wörter",
+  "wordOne": "Wort",
+  "wpmUnit": "{wpm} WPM"
+};
+    var BUFFER = 0.85;
+    var scenario = document.getElementById('siloScenario');
+    var wordsInput = document.getElementById('siloWords');
+    var wordsOut = document.getElementById('siloWordsOut');
+    var wpmInput = document.getElementById('siloWpm');
+    var wpmOut = document.getElementById('siloWpmOut');
+    var budgetOut = document.getElementById('siloBudgetOut');
+    var budgetLabel = document.getElementById('siloBudgetLabel');
+    var rawOut = document.getElementById('siloRawOut');
+    var bufferOut = document.getElementById('siloBufferOut');
+    var silentOut = document.getElementById('siloSilentOut');
+    var laughsToggle = document.getElementById('siloLaughs');
+    function group(digits) { return digits.replace(/\B(?=(\d{3})+(?!\d))/g, L10N.thousands); }
+    function words(n) {
+      var value = Math.round(n);
+      return group(String(value)) + ' ' + (value === 1 ? L10N.wordOne : L10N.words);
+    }
+    function fmt(sec) {
+      var m = Math.floor(sec / 60); var s = Math.round(sec % 60);
+      if (s === 60) { m += 1; s = 0; }
+      return m + ' min ' + s + ' sec';
+    }
+    function update(fromScenario) {
+      var wc = Math.min(2000, Math.max(50, parseInt(wordsInput.value, 10) || 520));
+      var rate = Math.min(250, Math.max(60, parseInt(wpmInput.value, 10) || 130));
+      wordsOut.textContent = words(wc);
+      wpmOut.textContent = L10N.wpmUnit.replace(/\{(\w+)\}/g, function () { return rate; });
+      var raw = wc / rate * 60;
+      var buf = wc / (rate * BUFFER) * 60;
+      rawOut.textContent = fmt(raw);
+      bufferOut.textContent = fmt(buf);
+      silentOut.textContent = fmt(wc / 230 * 60);
+      if (laughsToggle.checked) {
+        budgetOut.textContent = fmt(buf);
+        budgetLabel.textContent = 'Bühnenzeit (mit Lachen & Pausen)';
+      } else {
+        budgetOut.textContent = fmt(raw);
+        budgetLabel.textContent = 'Sprechzeit';
+      }
+      if (!fromScenario) {
+        var match = scenario.querySelector('option[value="' + rate + '"]');
+        scenario.value = match ? String(rate) : 'custom';
+      }
+    }
+    scenario.addEventListener('change', function () {
+      if (scenario.value !== 'custom') wpmInput.value = scenario.value;
+      update(true);
+    });
+    wordsInput.addEventListener('input', function () { update(false); });
+    wpmInput.addEventListener('input', function () { update(false); });
+    laughsToggle.addEventListener('change', function () { update(false); });
+    update(true);
+  })();
+</script>
+<script>window.TT_L10N = {"words": "Wörter", "chars": "Zeichen", "wpm": "WPM", "part": "Teil", "partLeft": "in diesem Teil übrig", "ready": "Bereit", "onTime": "Im Zeitplan", "minReached": "Minimum erreicht — Sie dürfen enden", "wrapUp": "Zum Ende kommen", "overtime": "Zeit um", "start": "Start", "pause": "Pause", "resume": "Weiter", "underBy": "Darunter um", "overBy": "Darüber um", "onTimeExact": "Genau richtig", "yourPace": "Ihr Tempo in diesem Lauf"};</script><script>
+(function () {
+  var L = window.TT_L10N;
+  function $(id) { return document.getElementById(id); }
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  function fmt(sec) { sec = Math.max(0, Math.round(sec)); return Math.floor(sec / 60) + ':' + pad(sec % 60); }
+  function fmtSigned(sec) { return (sec < 0 ? '+' : '') + fmt(Math.abs(sec)); }
+  function parseMS(v, fallback) {
+    v = String(v || '').trim(); if (!v) return fallback;
+    if (v.indexOf(':') >= 0) { var p = v.split(':'); return (parseInt(p[0], 10) || 0) * 60 + (parseInt(p[1], 10) || 0); }
+    var n = parseFloat(v); return isNaN(n) ? fallback : Math.round(n * 60);
+  }
+  var text = $('ttText'), wpm = $('ttWpm');
+  var state = { green: 300, yellow: 360, red: 420, elapsed: 0, running: false, lastTs: 0, timer: null, parts: [], sndGreen: false, sndYellow: false, sndRed: false, wake: null };
+  function countWords() { var t = (text.value || '').trim(); var w = t ? t.split(/\s+/).length : 0; return { words: w, chars: (text.value || '').length }; }
+  function updateEstimate() {
+    var c = countWords(), rate = parseInt(wpm.value, 10) || 130;
+    $('ttWpmOut').textContent = rate + ' ' + L.wpm;
+    $('ttCountOut').textContent = c.words + ' ' + L.words + ' · ' + c.chars + ' ' + L.chars;
+    $('ttEstOut').textContent = c.words ? fmt(c.words / rate * 60) : '0:00';
+    return c;
+  }
+  function setSignals(g, y, r) {
+    state.green = g; state.yellow = y; state.red = r;
+    $('ttGreen').value = fmt(g); $('ttYellow').value = fmt(y); $('ttRed').value = fmt(r);
+    state.sndGreen = state.sndYellow = state.sndRed = false;
+    render();
+  }
+  function signalsFromTarget(t) { var g = t >= 180 ? t - 60 : Math.round(t * 0.75); var y = t >= 120 ? t - 30 : Math.round(t * 0.9); setSignals(g, Math.max(g + 1, y), t); }
+  function readSignals() {
+    state.green = parseMS($('ttGreen').value, state.green);
+    state.yellow = parseMS($('ttYellow').value, state.yellow);
+    state.red = parseMS($('ttRed').value, state.red);
+  }
+  function readParts() {
+    var rows = document.querySelectorAll('.tt-part-row'); var parts = []; var acc = 0;
+    rows.forEach(function (row) {
+      var name = row.querySelector('.tt-part-name').value.trim();
+      var mins = parseFloat(row.querySelector('.tt-part-min').value) || 0;
+      if (mins > 0) { acc += Math.round(mins * 60); parts.push({ name: name || (L.part + ' ' + (parts.length + 1)), end: acc }); }
+    });
+    return parts;
+  }
+  function currentPart() {
+    for (var i = 0; i < state.parts.length; i++) { if (state.elapsed < state.parts[i].end) return i; }
+    return state.parts.length - 1;
+  }
+  function beep(freq) {
+    if (!$('ttSound').checked) return;
+    try { var ctx = beep.ctx || (beep.ctx = new (window.AudioContext || window.webkitAudioContext)()); var o = ctx.createOscillator(), g = ctx.createGain(); o.frequency.value = freq; o.connect(g); g.connect(ctx.destination); g.gain.setValueAtTime(0.15, ctx.currentTime); g.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.4); o.start(); o.stop(ctx.currentTime + 0.4); } catch (e) {}
+  }
+  function render() {
+    var e = state.elapsed, r = state.red;
+    var remain = r - e;
+    $('ttClock').textContent = remain >= 0 ? fmt(remain) : fmtSigned(remain);
+    $('ttElapsed').textContent = fmt(e);
+    $('ttTargetOut').textContent = fmt(r);
+    var stage = $('ttStage'), status = L.ready, cls = 'tt-stage-ready';
+    if (state.running || e > 0) {
+      if (e >= r) { status = L.overtime; cls = 'tt-stage-red'; }
+      else if (e >= state.yellow) { status = L.wrapUp; cls = 'tt-stage-red-soon'; }
+      else if (e >= state.green) { status = L.onTime; cls = 'tt-stage-amber'; }
+      else { status = L.onTime; cls = 'tt-stage-green'; }
+      if (e >= state.green && e < state.yellow) { cls = 'tt-stage-green-on'; status = L.minReached; }
+    }
+    stage.className = 'tt-stage ' + cls;
+    $('ttStatus').textContent = status;
+    var pct = r > 0 ? Math.min(100, e / r * 100) : 0;
+    $('ttBar').style.width = pct + '%';
+    var pi = $('ttPartInfo');
+    if (state.parts.length) {
+      var idx = currentPart(), p = state.parts[idx];
+      var start = idx === 0 ? 0 : state.parts[idx - 1].end;
+      pi.textContent = (idx + 1) + '/' + state.parts.length + ' · ' + p.name + ' · ' + fmt(p.end - e) + ' ' + L.partLeft;
+      pi.style.display = '';
+    } else { pi.style.display = 'none'; }
+    $('ttStartPause').textContent = state.running ? L.pause : (e > 0 ? L.resume : L.start);
+  }
+  function tick() {
+    var now = Date.now();
+    state.elapsed += (now - state.lastTs) / 1000; state.lastTs = now;
+    if (!state.sndGreen && state.elapsed >= state.green) { state.sndGreen = true; beep(660); }
+    if (!state.sndYellow && state.elapsed >= state.yellow) { state.sndYellow = true; beep(880); }
+    if (!state.sndRed && state.elapsed >= state.red) { state.sndRed = true; beep(520); if (navigator.vibrate) navigator.vibrate(200); }
+    render();
+  }
+  function startPause() {
+    if (state.running) {
+      state.running = false; clearInterval(state.timer);
+      if (state.wake) { try { state.wake.release(); } catch (e) {} state.wake = null; }
+    } else {
+      readSignals();
+      if ($('ttPartsOn').checked) { state.parts = readParts(); if (state.parts.length) { setSignals(state.green, state.yellow, state.parts[state.parts.length - 1].end); } }
+      state.running = true; state.lastTs = Date.now();
+      state.timer = setInterval(tick, 200);
+      if ($('ttAwake').checked && navigator.wakeLock) { navigator.wakeLock.request('screen').then(function (w) { state.wake = w; }).catch(function () {}); }
+    }
+    render();
+  }
+  function reset() { state.running = false; clearInterval(state.timer); state.elapsed = 0; state.sndGreen = state.sndYellow = state.sndRed = false; render(); }
+  function loadLog() { try { return JSON.parse(localStorage.getItem('stc-speech-timer-log') || '[]'); } catch (e) { return []; } }
+  function saveLog(l) { try { localStorage.setItem('stc-speech-timer-log', JSON.stringify(l.slice(0, 20))); } catch (e) {} }
+  function drawLog() {
+    var log = loadLog(), body = $('ttLogBody'); body.innerHTML = '';
+    log.forEach(function (run, i) {
+      var diff = run.actual - run.target;
+      var res = diff === 0 ? L.onTimeExact : (diff < 0 ? L.underBy + ' ' + fmt(-diff) : L.overBy + ' ' + fmt(diff));
+      var tr = document.createElement('tr');
+      tr.innerHTML = '<td>' + (i + 1) + '</td><td>' + fmt(run.target) + '</td><td>' + fmt(run.actual) + '</td><td>' + res + '</td>';
+      body.appendChild(tr);
+    });
+    $('ttLogEmpty').style.display = log.length ? 'none' : '';
+  }
+  function finish() {
+    if (state.elapsed <= 0) return;
+    state.running = false; clearInterval(state.timer);
+    var log = loadLog(); log.unshift({ target: state.red, actual: Math.round(state.elapsed) }); saveLog(log); drawLog();
+    var c = countWords(), pace = $('ttPaceOut');
+    if (c.words > 0 && state.elapsed > 5) { pace.textContent = L.yourPace + ': ' + Math.round(c.words / (state.elapsed / 60)) + ' ' + L.wpm; pace.style.display = ''; }
+    render();
+  }
+  document.querySelectorAll('[data-preset]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var p = b.getAttribute('data-preset').split(',').map(Number);
+      reset(); setSignals(p[0], p[1], p[2]);
+    });
+  });
+  $('ttUseBtn').addEventListener('click', function () {
+    var c = updateEstimate(), rate = parseInt(wpm.value, 10) || 130;
+    if (c.words > 0) { reset(); signalsFromTarget(Math.round(c.words / rate * 60)); }
+  });
+  $('ttCustomBtn').addEventListener('click', function () {
+    var t = (parseInt($('ttMin').value, 10) || 0) * 60 + (parseInt($('ttSec').value, 10) || 0);
+    if (t > 0) { reset(); signalsFromTarget(t); }
+  });
+  ['ttGreen', 'ttYellow', 'ttRed'].forEach(function (id) { $(id).addEventListener('change', function () { readSignals(); render(); }); });
+  text.addEventListener('input', updateEstimate);
+  wpm.addEventListener('input', updateEstimate);
+  $('ttStartPause').addEventListener('click', startPause);
+  $('ttReset').addEventListener('click', reset);
+  $('ttFinish').addEventListener('click', finish);
+  $('ttClearLog').addEventListener('click', function () { saveLog([]); drawLog(); });
+  $('ttFull').addEventListener('click', function () {
+    var el = $('ttTool');
+    if (document.fullscreenElement) { document.exitFullscreen(); }
+    else if (el.requestFullscreen) { el.requestFullscreen(); }
+  });
+  $('ttNextPart').addEventListener('click', function () {
+    if (!state.parts.length) return;
+    var idx = currentPart();
+    if (idx < state.parts.length - 1) { state.elapsed = state.parts[idx].end; render(); }
+  });
+  $('ttPartsOn').addEventListener('change', function () { $('ttPartsWrap').style.display = this.checked ? '' : 'none'; });
+  $('ttAddPart').addEventListener('click', function () {
+    var wrap = $('ttPartsRows'); if (wrap.children.length >= 8) return;
+    var row = wrap.children[0].cloneNode(true);
+    row.querySelector('.tt-part-name').value = ''; row.querySelector('.tt-part-min').value = '';
+    wrap.appendChild(row);
+  });
+  document.addEventListener('keydown', function (ev) {
+    var tag = (ev.target.tagName || '').toLowerCase();
+    if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
+    if (ev.code === 'Space') { ev.preventDefault(); startPause(); }
+    else if (ev.key === 'f' || ev.key === 'F') { $('ttFull').click(); }
+    else if (ev.key === 'r' || ev.key === 'R') { reset(); }
+  });
+  setSignals(300, 360, 420);
+  updateEstimate(); drawLog(); render();
+})();
+</script>
+</body>
+</html>
