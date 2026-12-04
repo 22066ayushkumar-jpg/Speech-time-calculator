@@ -168,23 +168,25 @@ html[data-theme="dark"] .tt-tool:fullscreen{background:#111}
     <h1 id="page-title">स्पीच टाइमर</h1>
     <p class="stc-updated">Speech Time Calculator · उपयोग मुफ़्त · 100% निजी · कोई साइन-अप नहीं</p>
 
-    <section class="stc-page-card stc-silo-answer" aria-labelledby="answer-heading">
-      <h2 id="answer-heading">छोटा जवाब</h2>
-      <p>अपना लक्ष्य समय सेट करें, Start दबाएँ और बोलना शुरू करें। जब तक समय है, स्क्रीन शांत रहती है। न्यूनतम समय पूरा होते ही वह <strong>हरी</strong> हो जाती है, समेटने का समय आने पर <strong>पीली</strong> और समय खत्म होने पर <strong>लाल</strong>। अगर आप आगे निकल जाएँ, तो यह गिनती जारी रखता है, ताकि आपको ठीक पता चले कि आप कितना आगे गए।</p>
-      <p>आप पहले अपनी पूरी स्क्रिप्ट भी डाल सकते हैं। टाइमर आपके शब्द गिनता है, आपकी गति से समय निकालता है और सिग्नल खुद सेट कर देता है। कुछ भी रिकॉर्ड नहीं होता और कुछ भी आपके ब्राउज़र से बाहर नहीं जाता।</p>
-    </section>
-
     <section class="stc-card stc-silo-calc tt-tool" id="ttTool" aria-labelledby="tool-heading">
       <div class="stc-card-heading"><h2 id="tool-heading">स्पीच टाइमर</h2><span class="stc-private-tag"><span aria-hidden="true">●</span> आपके ब्राउज़र में चलता है</span></div>
 
-      <label class="stc-silo-field" for="ttText"><span>आपका भाषण (वैकल्पिक) — शब्दों से टाइमर सेट करने के लिए यहाँ डालें</span></label>
-      <textarea id="ttText" rows="5" style="width:100%" placeholder="अपना भाषण यहाँ डालें…"></textarea>
-      <p class="stc-silo-readout"><span id="ttCountOut">0 शब्द · 0 अक्षर</span></p>
-      <div class="stc-silo-calc-grid">
-        <label class="stc-silo-field" for="ttWpm"><span>आपकी गति: <output id="ttWpmOut" for="ttWpm">130 WPM</output></span><input class="stc-range" id="ttWpm" type="range" min="100" max="180" step="5" value="130"></label>
-        <div class="stc-silo-field"><span>अनुमानित बोलने का समय</span><strong class="stc-silo-budget" id="ttEstOut">0:00</strong></div>
+      <div class="tt-stage tt-stage-ready" id="ttStage">
+        <div class="tt-clock" id="ttClock">7:00</div>
+        <div class="tt-status" id="ttStatus">तैयार</div>
+        <div class="tt-meta"><span>बीता समय: <strong id="ttElapsed">0:00</strong></span><span>लक्ष्य: <strong id="ttTargetOut">7:00</strong></span><span id="ttPartInfo" style="display:none"></span></div>
+        <div class="tt-bar-wrap"><div class="tt-bar" id="ttBar"></div></div>
       </div>
-      <p><button type="button" class="stc-button stc-button-soft" id="ttUseBtn">मेरी स्क्रिप्ट से टाइमर सेट करें</button></p>
+
+      <div class="tt-controls">
+        <button type="button" class="stc-button stc-button-primary" id="ttStartPause">शुरू करें</button>
+        <button type="button" class="stc-button stc-button-outline" id="ttReset">रीसेट</button>
+        <button type="button" class="stc-button stc-button-outline" id="ttFinish">खत्म करें और रन लॉग करें</button>
+        <button type="button" class="stc-button stc-button-outline" id="ttFull">पूरी स्क्रीन</button>
+      </div>
+      <p class="stc-silo-readout"><label><input type="checkbox" id="ttSound"> हर सिग्नल पर आवाज़ बजाएँ</label> · <label><input type="checkbox" id="ttAwake" checked> स्क्रीन को जगाए रखें</label></p>
+      <p class="stc-silo-readout">कीबोर्ड: Space = शुरू या रोकें · F = पूरी स्क्रीन · R = रीसेट। टाइप करते समय शॉर्टकट रुक जाते हैं।</p>
+      <p class="stc-silo-budget" id="ttPaceOut" style="display:none"></p>
 
       <h3>तुरंत प्रीसेट</h3>
       <div class="tt-presets"><button type="button" class="stc-button stc-button-soft" data-preset="60,90,120">Table Topics · 1–2 मिनट</button><button type="button" class="stc-button stc-button-soft" data-preset="150,170,180">3 मिनट</button><button type="button" class="stc-button stc-button-soft" data-preset="240,270,300">5 मिनट</button><button type="button" class="stc-button stc-button-soft" data-preset="300,360,420">Toastmasters · 5–7 मिनट</button><button type="button" class="stc-button stc-button-soft" data-preset="540,570,600">10 मिनट</button><button type="button" class="stc-button stc-button-soft" data-preset="1020,1050,1080">TED · 18 मिनट</button></div>
@@ -209,27 +211,25 @@ html[data-theme="dark"] .tt-tool:fullscreen{background:#111}
         <button type="button" class="stc-button stc-button-soft" id="ttNextPart">अगला हिस्सा</button></p>
       </div>
 
-      <div class="tt-stage tt-stage-ready" id="ttStage">
-        <div class="tt-clock" id="ttClock">7:00</div>
-        <div class="tt-status" id="ttStatus">तैयार</div>
-        <div class="tt-meta"><span>बीता समय: <strong id="ttElapsed">0:00</strong></span><span>लक्ष्य: <strong id="ttTargetOut">7:00</strong></span><span id="ttPartInfo" style="display:none"></span></div>
-        <div class="tt-bar-wrap"><div class="tt-bar" id="ttBar"></div></div>
+      <h3>आपका भाषण (वैकल्पिक) — शब्दों से टाइमर सेट करने के लिए यहाँ डालें</h3>
+      <textarea id="ttText" rows="5" style="width:100%" placeholder="अपना भाषण यहाँ डालें…"></textarea>
+      <p class="stc-silo-readout"><span id="ttCountOut">0 शब्द · 0 अक्षर</span></p>
+      <div class="stc-silo-calc-grid">
+        <label class="stc-silo-field" for="ttWpm"><span>आपकी गति: <output id="ttWpmOut" for="ttWpm">130 WPM</output></span><input class="stc-range" id="ttWpm" type="range" min="100" max="180" step="5" value="130"></label>
+        <div class="stc-silo-field"><span>अनुमानित बोलने का समय</span><strong class="stc-silo-budget" id="ttEstOut">0:00</strong></div>
       </div>
-
-      <div class="tt-controls">
-        <button type="button" class="stc-button stc-button-primary" id="ttStartPause">शुरू करें</button>
-        <button type="button" class="stc-button stc-button-outline" id="ttReset">रीसेट</button>
-        <button type="button" class="stc-button stc-button-outline" id="ttFinish">खत्म करें और रन लॉग करें</button>
-        <button type="button" class="stc-button stc-button-outline" id="ttFull">पूरी स्क्रीन</button>
-      </div>
-      <p class="stc-silo-readout"><label><input type="checkbox" id="ttSound"> हर सिग्नल पर आवाज़ बजाएँ</label> · <label><input type="checkbox" id="ttAwake" checked> स्क्रीन को जगाए रखें</label></p>
-      <p class="stc-silo-readout">कीबोर्ड: Space = शुरू या रोकें · F = पूरी स्क्रीन · R = रीसेट। टाइप करते समय शॉर्टकट रुक जाते हैं।</p>
-      <p class="stc-silo-budget" id="ttPaceOut" style="display:none"></p>
+      <p><button type="button" class="stc-button stc-button-soft" id="ttUseBtn">मेरी स्क्रिप्ट से टाइमर सेट करें</button></p>
 
       <h3>अभ्यास लॉग</h3>
       <div class="stc-table-wrap"><table class="stc-reference-table stc-silo-table-el"><thead><tr><th scope="col">#</th><th scope="col">लक्ष्य</th><th scope="col">असली समय</th><th scope="col">नतीजा</th></tr></thead><tbody id="ttLogBody"></tbody></table></div>
       <p id="ttLogEmpty">अभी कोई रन नहीं। अभ्यास के अंत में Finish दबाएँ और आपका रन यहाँ दिखेगा।</p>
       <p><button type="button" class="stc-button stc-button-soft" id="ttClearLog">लॉग साफ़ करें</button></p>
+    </section>
+
+    <section class="stc-page-card stc-silo-answer" aria-labelledby="answer-heading">
+      <h2 id="answer-heading">छोटा जवाब</h2>
+      <p>अपना लक्ष्य समय सेट करें, Start दबाएँ और बोलना शुरू करें। जब तक समय है, स्क्रीन शांत रहती है। न्यूनतम समय पूरा होते ही वह <strong>हरी</strong> हो जाती है, समेटने का समय आने पर <strong>पीली</strong> और समय खत्म होने पर <strong>लाल</strong>। अगर आप आगे निकल जाएँ, तो यह गिनती जारी रखता है, ताकि आपको ठीक पता चले कि आप कितना आगे गए।</p>
+      <p>आप पहले अपनी पूरी स्क्रिप्ट भी डाल सकते हैं। टाइमर आपके शब्द गिनता है, आपकी गति से समय निकालता है और सिग्नल खुद सेट कर देता है। कुछ भी रिकॉर्ड नहीं होता और कुछ भी आपके ब्राउज़र से बाहर नहीं जाता।</p>
     </section>
 
     <section class="stc-silo-table stc-silo-matrix" aria-labelledby="table-heading">
@@ -272,7 +272,8 @@ html[data-theme="dark"] .tt-tool:fullscreen{background:#111}
       </ul>
     </section>
 
-    <section class="stc-silo-related" aria-labelledby="related-heading"><h2 id="related-heading">संबंधित भाषण लंबाई गाइड</h2><ul class="stc-related-list"><li><a href="/hi/minutes/5-minute-speech/">5-मिनट का भाषण</a><span>650 शब्द</span></li>
+    <section class="stc-silo-related" aria-labelledby="related-heading"><h2 id="related-heading">संबंधित भाषण लंबाई गाइड</h2><ul class="stc-related-list"><li><a href="/hi/tools/presentation-timer/">प्रेजेंटेशन टाइमर</a><span>मुफ़्त टूल · नया</span></li>
+<li><a href="/hi/minutes/5-minute-speech/">5-मिनट का भाषण</a><span>650 शब्द</span></li>
 <li><a href="/hi/minutes/3-minute-speech/">3-मिनट का भाषण</a><span>390 शब्द</span></li>
 <li><a href="/hi/words/500-words/">500-शब्द का भाषण</a><span>3 मिनट 51 सेकंड</span></li>
 <li><a href="/hi/occasions/best-man-speech/">बेस्ट मैन स्पीच</a><span>3–5 मिनट · 390–650 शब्द</span></li>
