@@ -168,23 +168,25 @@ html[data-theme="dark"] .tt-tool:fullscreen{background:#111}
     <h1 id="page-title">Temporizador de discursos</h1>
     <p class="stc-updated">Speech Time Calculator · Grátis · 100 % privado · Sem registos</p>
 
-    <section class="stc-page-card stc-silo-answer" aria-labelledby="answer-heading">
-      <h2 id="answer-heading">A resposta curta</h2>
-      <p>Defina o seu tempo alvo, prima Iniciar e fale. O ecrã fica calmo enquanto tem tempo, fica <strong>verde</strong> quando atinge o seu mínimo, <strong>amarelo</strong> quando é hora de ir fechando e <strong>vermelho</strong> quando o seu tempo acaba. Se ultrapassar, ele continua a contar, para ver exatamente quanto ultrapassou.</p>
-      <p>Também pode colar primeiro todo o seu texto. O temporizador conta as suas palavras, calcula quanto o discurso deve demorar ao seu ritmo e define os sinais por si. Nada é gravado e nada sai do seu navegador.</p>
-    </section>
-
     <section class="stc-card stc-silo-calc tt-tool" id="ttTool" aria-labelledby="tool-heading">
       <div class="stc-card-heading"><h2 id="tool-heading">Temporizador de discursos</h2><span class="stc-private-tag"><span aria-hidden="true">●</span> Funciona no seu navegador</span></div>
 
-      <label class="stc-silo-field" for="ttText"><span>O seu discurso (opcional) — cole-o para definir o temporizador a partir das suas palavras</span></label>
-      <textarea id="ttText" rows="5" style="width:100%" placeholder="Cole aqui o seu discurso…"></textarea>
-      <p class="stc-silo-readout"><span id="ttCountOut">0 palavras · 0 caracteres</span></p>
-      <div class="stc-silo-calc-grid">
-        <label class="stc-silo-field" for="ttWpm"><span>O seu ritmo: <output id="ttWpmOut" for="ttWpm">130 PPM</output></span><input class="stc-range" id="ttWpm" type="range" min="100" max="180" step="5" value="130"></label>
-        <div class="stc-silo-field"><span>Tempo estimado de fala</span><strong class="stc-silo-budget" id="ttEstOut">0:00</strong></div>
+      <div class="tt-stage tt-stage-ready" id="ttStage">
+        <div class="tt-clock" id="ttClock">7:00</div>
+        <div class="tt-status" id="ttStatus">Pronto</div>
+        <div class="tt-meta"><span>Decorrido: <strong id="ttElapsed">0:00</strong></span><span>Alvo: <strong id="ttTargetOut">7:00</strong></span><span id="ttPartInfo" style="display:none"></span></div>
+        <div class="tt-bar-wrap"><div class="tt-bar" id="ttBar"></div></div>
       </div>
-      <p><button type="button" class="stc-button stc-button-soft" id="ttUseBtn">Definir o temporizador com o meu texto</button></p>
+
+      <div class="tt-controls">
+        <button type="button" class="stc-button stc-button-primary" id="ttStartPause">Iniciar</button>
+        <button type="button" class="stc-button stc-button-outline" id="ttReset">Repor</button>
+        <button type="button" class="stc-button stc-button-outline" id="ttFinish">Terminar e registar</button>
+        <button type="button" class="stc-button stc-button-outline" id="ttFull">Ecrã inteiro</button>
+      </div>
+      <p class="stc-silo-readout"><label><input type="checkbox" id="ttSound"> Tocar um som em cada sinal</label> · <label><input type="checkbox" id="ttAwake" checked> Manter o ecrã ligado</label></p>
+      <p class="stc-silo-readout">Teclado: Espaço = iniciar ou pausar · F = ecrã inteiro · R = repor. Os atalhos pausam enquanto escreve.</p>
+      <p class="stc-silo-budget" id="ttPaceOut" style="display:none"></p>
 
       <h3>Predefinições rápidas</h3>
       <div class="tt-presets"><button type="button" class="stc-button stc-button-soft" data-preset="60,90,120">Table Topics · 1–2 min</button><button type="button" class="stc-button stc-button-soft" data-preset="150,170,180">3 minutos</button><button type="button" class="stc-button stc-button-soft" data-preset="240,270,300">5 minutos</button><button type="button" class="stc-button stc-button-soft" data-preset="300,360,420">Toastmasters · 5–7 min</button><button type="button" class="stc-button stc-button-soft" data-preset="540,570,600">10 minutos</button><button type="button" class="stc-button stc-button-soft" data-preset="1020,1050,1080">TED · 18 min</button></div>
@@ -209,27 +211,25 @@ html[data-theme="dark"] .tt-tool:fullscreen{background:#111}
         <button type="button" class="stc-button stc-button-soft" id="ttNextPart">Parte seguinte</button></p>
       </div>
 
-      <div class="tt-stage tt-stage-ready" id="ttStage">
-        <div class="tt-clock" id="ttClock">7:00</div>
-        <div class="tt-status" id="ttStatus">Pronto</div>
-        <div class="tt-meta"><span>Decorrido: <strong id="ttElapsed">0:00</strong></span><span>Alvo: <strong id="ttTargetOut">7:00</strong></span><span id="ttPartInfo" style="display:none"></span></div>
-        <div class="tt-bar-wrap"><div class="tt-bar" id="ttBar"></div></div>
+      <h3>O seu discurso (opcional) — cole-o para definir o temporizador a partir das suas palavras</h3>
+      <textarea id="ttText" rows="5" style="width:100%" placeholder="Cole aqui o seu discurso…"></textarea>
+      <p class="stc-silo-readout"><span id="ttCountOut">0 palavras · 0 caracteres</span></p>
+      <div class="stc-silo-calc-grid">
+        <label class="stc-silo-field" for="ttWpm"><span>O seu ritmo: <output id="ttWpmOut" for="ttWpm">130 PPM</output></span><input class="stc-range" id="ttWpm" type="range" min="100" max="180" step="5" value="130"></label>
+        <div class="stc-silo-field"><span>Tempo estimado de fala</span><strong class="stc-silo-budget" id="ttEstOut">0:00</strong></div>
       </div>
-
-      <div class="tt-controls">
-        <button type="button" class="stc-button stc-button-primary" id="ttStartPause">Iniciar</button>
-        <button type="button" class="stc-button stc-button-outline" id="ttReset">Repor</button>
-        <button type="button" class="stc-button stc-button-outline" id="ttFinish">Terminar e registar</button>
-        <button type="button" class="stc-button stc-button-outline" id="ttFull">Ecrã inteiro</button>
-      </div>
-      <p class="stc-silo-readout"><label><input type="checkbox" id="ttSound"> Tocar um som em cada sinal</label> · <label><input type="checkbox" id="ttAwake" checked> Manter o ecrã ligado</label></p>
-      <p class="stc-silo-readout">Teclado: Espaço = iniciar ou pausar · F = ecrã inteiro · R = repor. Os atalhos pausam enquanto escreve.</p>
-      <p class="stc-silo-budget" id="ttPaceOut" style="display:none"></p>
+      <p><button type="button" class="stc-button stc-button-soft" id="ttUseBtn">Definir o temporizador com o meu texto</button></p>
 
       <h3>Registo de prática</h3>
       <div class="stc-table-wrap"><table class="stc-reference-table stc-silo-table-el"><thead><tr><th scope="col">#</th><th scope="col">Alvo</th><th scope="col">Real</th><th scope="col">Resultado</th></tr></thead><tbody id="ttLogBody"></tbody></table></div>
       <p id="ttLogEmpty">Ainda não há ensaios. Prima Terminar no fim de um ensaio e o seu resultado aparece aqui.</p>
       <p><button type="button" class="stc-button stc-button-soft" id="ttClearLog">Limpar registo</button></p>
+    </section>
+
+    <section class="stc-page-card stc-silo-answer" aria-labelledby="answer-heading">
+      <h2 id="answer-heading">A resposta curta</h2>
+      <p>Defina o seu tempo alvo, prima Iniciar e fale. O ecrã fica calmo enquanto tem tempo, fica <strong>verde</strong> quando atinge o seu mínimo, <strong>amarelo</strong> quando é hora de ir fechando e <strong>vermelho</strong> quando o seu tempo acaba. Se ultrapassar, ele continua a contar, para ver exatamente quanto ultrapassou.</p>
+      <p>Também pode colar primeiro todo o seu texto. O temporizador conta as suas palavras, calcula quanto o discurso deve demorar ao seu ritmo e define os sinais por si. Nada é gravado e nada sai do seu navegador.</p>
     </section>
 
     <section class="stc-silo-table stc-silo-matrix" aria-labelledby="table-heading">
@@ -272,7 +272,8 @@ html[data-theme="dark"] .tt-tool:fullscreen{background:#111}
       </ul>
     </section>
 
-    <section class="stc-silo-related" aria-labelledby="related-heading"><h2 id="related-heading">Guias relacionados de duração de discursos</h2><ul class="stc-related-list"><li><a href="/pt/minutes/5-minute-speech/">Discurso de 5 minutos</a><span>650 palavras</span></li>
+    <section class="stc-silo-related" aria-labelledby="related-heading"><h2 id="related-heading">Guias relacionados de duração de discursos</h2><ul class="stc-related-list"><li><a href="/pt/tools/presentation-timer/">Temporizador de apresentações</a><span>ferramenta gratuita · novo</span></li>
+<li><a href="/pt/minutes/5-minute-speech/">Discurso de 5 minutos</a><span>650 palavras</span></li>
 <li><a href="/pt/minutes/3-minute-speech/">Discurso de 3 minutos</a><span>390 palavras</span></li>
 <li><a href="/pt/words/500-words/">Discurso de 500 palavras</a><span>3 min 51 s</span></li>
 <li><a href="/pt/occasions/best-man-speech/">Discurso de padrinho</a><span>3–5 min · 390–650 palavras</span></li>
