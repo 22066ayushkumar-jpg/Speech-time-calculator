@@ -168,23 +168,25 @@ html[data-theme="dark"] .tt-tool:fullscreen{background:#111}
     <h1 id="page-title">Redezeit-Timer</h1>
     <p class="stc-updated">Speech Time Calculator · Kostenlos · 100 % privat · Keine Anmeldung</p>
 
-    <section class="stc-page-card stc-silo-answer" aria-labelledby="answer-heading">
-      <h2 id="answer-heading">Die kurze Antwort</h2>
-      <p>Stellen Sie Ihre Zielzeit ein, drücken Sie Start und sprechen Sie. Der Bildschirm bleibt ruhig, solange Sie Zeit haben, wird <strong>grün</strong>, wenn Sie Ihr Minimum erreichen, <strong>gelb</strong>, wenn Sie zum Ende kommen sollten, und <strong>rot</strong>, wenn Ihre Zeit um ist. Wenn Sie überziehen, zählt er weiter, damit Sie genau sehen, wie weit Sie darüber liegen.</p>
-      <p>Sie können auch zuerst Ihr ganzes Skript einfügen. Der Timer zählt Ihre Wörter, berechnet Ihre Redezeit in Ihrem Tempo und stellt die Signale für Sie ein. Nichts wird aufgezeichnet, und nichts verlässt Ihren Browser.</p>
-    </section>
-
     <section class="stc-card stc-silo-calc tt-tool" id="ttTool" aria-labelledby="tool-heading">
       <div class="stc-card-heading"><h2 id="tool-heading">Redezeit-Timer</h2><span class="stc-private-tag"><span aria-hidden="true">●</span> Läuft in Ihrem Browser</span></div>
 
-      <label class="stc-silo-field" for="ttText"><span>Ihre Rede (optional) — einfügen, um den Timer aus Ihren Wörtern zu stellen</span></label>
-      <textarea id="ttText" rows="5" style="width:100%" placeholder="Fügen Sie hier Ihre Rede ein…"></textarea>
-      <p class="stc-silo-readout"><span id="ttCountOut">0 Wörter · 0 Zeichen</span></p>
-      <div class="stc-silo-calc-grid">
-        <label class="stc-silo-field" for="ttWpm"><span>Ihr Tempo: <output id="ttWpmOut" for="ttWpm">130 WPM</output></span><input class="stc-range" id="ttWpm" type="range" min="100" max="180" step="5" value="130"></label>
-        <div class="stc-silo-field"><span>Geschätzte Redezeit</span><strong class="stc-silo-budget" id="ttEstOut">0:00</strong></div>
+      <div class="tt-stage tt-stage-ready" id="ttStage">
+        <div class="tt-clock" id="ttClock">7:00</div>
+        <div class="tt-status" id="ttStatus">Bereit</div>
+        <div class="tt-meta"><span>Vergangen: <strong id="ttElapsed">0:00</strong></span><span>Ziel: <strong id="ttTargetOut">7:00</strong></span><span id="ttPartInfo" style="display:none"></span></div>
+        <div class="tt-bar-wrap"><div class="tt-bar" id="ttBar"></div></div>
       </div>
-      <p><button type="button" class="stc-button stc-button-soft" id="ttUseBtn">Timer aus meinem Skript stellen</button></p>
+
+      <div class="tt-controls">
+        <button type="button" class="stc-button stc-button-primary" id="ttStartPause">Start</button>
+        <button type="button" class="stc-button stc-button-outline" id="ttReset">Zurücksetzen</button>
+        <button type="button" class="stc-button stc-button-outline" id="ttFinish">Beenden & Lauf speichern</button>
+        <button type="button" class="stc-button stc-button-outline" id="ttFull">Vollbild</button>
+      </div>
+      <p class="stc-silo-readout"><label><input type="checkbox" id="ttSound"> Bei jedem Signal einen Ton spielen</label> · <label><input type="checkbox" id="ttAwake" checked> Bildschirm wach halten</label></p>
+      <p class="stc-silo-readout">Tastatur: Leertaste = Start oder Pause · F = Vollbild · R = Zurücksetzen. Beim Tippen pausieren die Kürzel.</p>
+      <p class="stc-silo-budget" id="ttPaceOut" style="display:none"></p>
 
       <h3>Schnellauswahl</h3>
       <div class="tt-presets"><button type="button" class="stc-button stc-button-soft" data-preset="60,90,120">Table Topics · 1–2 Min.</button><button type="button" class="stc-button stc-button-soft" data-preset="150,170,180">3 Minuten</button><button type="button" class="stc-button stc-button-soft" data-preset="240,270,300">5 Minuten</button><button type="button" class="stc-button stc-button-soft" data-preset="300,360,420">Toastmasters · 5–7 Min.</button><button type="button" class="stc-button stc-button-soft" data-preset="540,570,600">10 Minuten</button><button type="button" class="stc-button stc-button-soft" data-preset="1020,1050,1080">TED · 18 Min.</button></div>
@@ -209,27 +211,25 @@ html[data-theme="dark"] .tt-tool:fullscreen{background:#111}
         <button type="button" class="stc-button stc-button-soft" id="ttNextPart">Nächster Teil</button></p>
       </div>
 
-      <div class="tt-stage tt-stage-ready" id="ttStage">
-        <div class="tt-clock" id="ttClock">7:00</div>
-        <div class="tt-status" id="ttStatus">Bereit</div>
-        <div class="tt-meta"><span>Vergangen: <strong id="ttElapsed">0:00</strong></span><span>Ziel: <strong id="ttTargetOut">7:00</strong></span><span id="ttPartInfo" style="display:none"></span></div>
-        <div class="tt-bar-wrap"><div class="tt-bar" id="ttBar"></div></div>
+      <h3>Ihre Rede (optional) — einfügen, um den Timer aus Ihren Wörtern zu stellen</h3>
+      <textarea id="ttText" rows="5" style="width:100%" placeholder="Fügen Sie hier Ihre Rede ein…"></textarea>
+      <p class="stc-silo-readout"><span id="ttCountOut">0 Wörter · 0 Zeichen</span></p>
+      <div class="stc-silo-calc-grid">
+        <label class="stc-silo-field" for="ttWpm"><span>Ihr Tempo: <output id="ttWpmOut" for="ttWpm">130 WPM</output></span><input class="stc-range" id="ttWpm" type="range" min="100" max="180" step="5" value="130"></label>
+        <div class="stc-silo-field"><span>Geschätzte Redezeit</span><strong class="stc-silo-budget" id="ttEstOut">0:00</strong></div>
       </div>
-
-      <div class="tt-controls">
-        <button type="button" class="stc-button stc-button-primary" id="ttStartPause">Start</button>
-        <button type="button" class="stc-button stc-button-outline" id="ttReset">Zurücksetzen</button>
-        <button type="button" class="stc-button stc-button-outline" id="ttFinish">Beenden & Lauf speichern</button>
-        <button type="button" class="stc-button stc-button-outline" id="ttFull">Vollbild</button>
-      </div>
-      <p class="stc-silo-readout"><label><input type="checkbox" id="ttSound"> Bei jedem Signal einen Ton spielen</label> · <label><input type="checkbox" id="ttAwake" checked> Bildschirm wach halten</label></p>
-      <p class="stc-silo-readout">Tastatur: Leertaste = Start oder Pause · F = Vollbild · R = Zurücksetzen. Beim Tippen pausieren die Kürzel.</p>
-      <p class="stc-silo-budget" id="ttPaceOut" style="display:none"></p>
+      <p><button type="button" class="stc-button stc-button-soft" id="ttUseBtn">Timer aus meinem Skript stellen</button></p>
 
       <h3>Übungsprotokoll</h3>
       <div class="stc-table-wrap"><table class="stc-reference-table stc-silo-table-el"><thead><tr><th scope="col">#</th><th scope="col">Ziel</th><th scope="col">Tatsächlich</th><th scope="col">Ergebnis</th></tr></thead><tbody id="ttLogBody"></tbody></table></div>
       <p id="ttLogEmpty">Noch keine Läufe. Drücken Sie am Ende einer Übung auf Beenden, und Ihr Lauf erscheint hier.</p>
       <p><button type="button" class="stc-button stc-button-soft" id="ttClearLog">Protokoll löschen</button></p>
+    </section>
+
+    <section class="stc-page-card stc-silo-answer" aria-labelledby="answer-heading">
+      <h2 id="answer-heading">Die kurze Antwort</h2>
+      <p>Stellen Sie Ihre Zielzeit ein, drücken Sie Start und sprechen Sie. Der Bildschirm bleibt ruhig, solange Sie Zeit haben, wird <strong>grün</strong>, wenn Sie Ihr Minimum erreichen, <strong>gelb</strong>, wenn Sie zum Ende kommen sollten, und <strong>rot</strong>, wenn Ihre Zeit um ist. Wenn Sie überziehen, zählt er weiter, damit Sie genau sehen, wie weit Sie darüber liegen.</p>
+      <p>Sie können auch zuerst Ihr ganzes Skript einfügen. Der Timer zählt Ihre Wörter, berechnet Ihre Redezeit in Ihrem Tempo und stellt die Signale für Sie ein. Nichts wird aufgezeichnet, und nichts verlässt Ihren Browser.</p>
     </section>
 
     <section class="stc-silo-table stc-silo-matrix" aria-labelledby="table-heading">
@@ -272,7 +272,8 @@ html[data-theme="dark"] .tt-tool:fullscreen{background:#111}
       </ul>
     </section>
 
-    <section class="stc-silo-related" aria-labelledby="related-heading"><h2 id="related-heading">Verwandte Leitfäden zur Redelänge</h2><ul class="stc-related-list"><li><a href="/de/minutes/5-minute-speech/">5-Minuten-Rede</a><span>650 Wörter</span></li>
+    <section class="stc-silo-related" aria-labelledby="related-heading"><h2 id="related-heading">Verwandte Leitfäden zur Redelänge</h2><ul class="stc-related-list"><li><a href="/de/tools/presentation-timer/">Präsentationstimer</a><span>kostenloses Tool · neu</span></li>
+<li><a href="/de/minutes/5-minute-speech/">5-Minuten-Rede</a><span>650 Wörter</span></li>
 <li><a href="/de/minutes/3-minute-speech/">3-Minuten-Rede</a><span>390 Wörter</span></li>
 <li><a href="/de/words/500-words/">500-Wörter-Rede</a><span>3 Min. 51 Sek.</span></li>
 <li><a href="/de/occasions/best-man-speech/">Trauzeugenrede</a><span>3–5 Min. · 390–650 Wörter</span></li>
