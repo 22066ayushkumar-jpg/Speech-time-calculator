@@ -1,0 +1,591 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8f7" id="themeColorMeta">
+  <title>Calculadora de tiempo de lectura — ¿Cuánto se tarda en leer?</title>
+  <meta name="description" content="Calculadora gratuita de tiempo de lectura. Pega cualquier texto, escribe un número de palabras o las páginas de un libro y descubre cuánto tardas en leerlo en silencio y en voz alta, a tu propio ritmo. Con test de velocidad, modo libro y etiqueta de “min de lectura” lista para copiar. Sin registro, nada se sube.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://speechtimercalculator.com/es/tools/reading-time-calculator/">
+  <link rel="alternate" hreflang="en" href="https://speechtimercalculator.com/tools/reading-time-calculator/">
+<link rel="alternate" hreflang="hi" href="https://speechtimercalculator.com/hi/tools/reading-time-calculator/">
+<link rel="alternate" hreflang="de" href="https://speechtimercalculator.com/de/tools/reading-time-calculator/">
+<link rel="alternate" hreflang="es" href="https://speechtimercalculator.com/es/tools/reading-time-calculator/">
+<link rel="alternate" hreflang="pt" href="https://speechtimercalculator.com/pt/tools/reading-time-calculator/">
+  <link rel="alternate" hreflang="x-default" href="https://speechtimercalculator.com/tools/reading-time-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://speechtimercalculator.com/es/tools/reading-time-calculator/">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Speech Time Calculator">
+  <meta property="og:title" content="Calculadora de tiempo de lectura — ¿Cuánto se tarda en leer?">
+  <meta property="og:description" content="Pega un texto y descubre cuánto tardas en leerlo — en silencio y en voz alta — a tu propio ritmo. Gratis, privado, sin registro.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Calculadora de tiempo de lectura — ¿Cuánto se tarda en leer?">
+  <meta name="twitter:description" content="Pega un texto y descubre cuánto tardas en leerlo — en silencio y en voz alta — a tu propio ritmo. Gratis, privado, sin registro.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script>try{if(localStorage.getItem('stc-theme')==='dark'||(!localStorage.getItem('stc-theme')&&matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.dataset.theme='dark';document.documentElement.style.colorScheme='dark';document.querySelector('#themeColorMeta').content='#000000'}}catch{}</script>
+  <link rel="stylesheet" href="/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://speechtimercalculator.com/es/tools/reading-time-calculator/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Speech Time Calculator",
+          "item": "https://speechtimercalculator.com/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Herramientas",
+          "item": "https://speechtimercalculator.com/es/tools/reading-time-calculator/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Calculadora de tiempo de lectura"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://speechtimercalculator.com/es/tools/reading-time-calculator/",
+      "url": "https://speechtimercalculator.com/es/tools/reading-time-calculator/",
+      "name": "Calculadora de tiempo de lectura — ¿Cuánto se tarda en leer?",
+      "breadcrumb": {
+        "@id": "https://speechtimercalculator.com/es/tools/reading-time-calculator/#breadcrumb"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://speechtimercalculator.com/es/tools/reading-time-calculator/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cómo se calcula el tiempo de lectura?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cuenta las palabras, divídelas por tu velocidad de lectura en palabras por minuto y multiplica por 60 para obtener segundos. Un texto de 1.000 palabras a 230 palabras por minuto es 1.000 ÷ 230 = 4,35 minutos, es decir, 4 minutos 21 segundos. Esta página muestra cada paso en “Mostrar el cálculo”."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuál es la velocidad media de lectura?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Una gran revisión de 190 estudios de 2019, de Marc Brysbaert, encontró que los adultos leen inglés en silencio a unas 238 palabras por minuto en no ficción y 260 en ficción, y en voz alta a unas 183. La mayoría de los adultos está entre 175 y 300 palabras por minuto. Esta página usa 230 como base, la misma velocidad que el resto de este sitio."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto se tarda en leer 1.000 palabras?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Unos 4 minutos 21 segundos en silencio a 230 palabras por minuto, o 4 minutos 12 segundos a la velocidad media de un adulto de 238. Leer las mismas 1.000 palabras en voz alta tarda unos 5 minutos 28 segundos, y decirlas como discurso unos 7 minutos 42 segundos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuántas palabras son una lectura de 5 minutos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Unas 1.150 palabras a 230 palabras por minuto, o 1.190 palabras a la velocidad media de un adulto de 238. Una lectura de 10 minutos son unas 2.300 palabras a 230, o 2.380 a 238. Escribe cualquier tiempo objetivo en el cuadro de “De minutos a palabras” de arriba para obtener el número exacto a tu velocidad."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto se tarda en leer un libro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Una novela típica de 300 páginas tiene unas 82.500 palabras (300 páginas × 275 palabras por página), que tardan unas 5 horas 59 minutos de lectura silenciosa a 230 palabras por minuto. Una novela de 90.000 palabras tarda unas 6 horas 31 minutos. Usa el modo libro de arriba: escribe las páginas y tus minutos al día, y te dirá los días para terminar y las páginas al día."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Coincidirá mi tiempo de lectura con la estimación de Medium?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No exactamente. Medium usa unas 265 palabras por minuto y añade unos segundos por cada imagen, así que su etiqueta suele ser más corta que una cifra exacta de palabras ÷ velocidad. Ghost usa 275 palabras por minuto y añade 12 segundos por la primera imagen. Esta página da el tiempo exacto a la velocidad que elijas, y la etiqueta de “min de lectura” lo redondea hacia arriba como hacen los blogs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo obtener el tiempo de lectura de un PDF o un documento de Word?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Abre un archivo .txt, .md o .html con el botón “Abrir un archivo” y se cuenta en tu navegador, nunca se sube. Los archivos de Word y PDF aún no se leen directamente: para ellos, copia el texto en el cuadro o escribe el número de palabras de tu documento. El resultado es el mismo de cualquier forma."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+.rt-modes{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.rt-modes button{cursor:pointer}
+.rt-mode-on{font-weight:700}
+.rt-big{font-size:clamp(34px,8vw,56px);font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums;margin:6px 0}
+.rt-results{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0}
+.rt-result{flex:1;min-width:150px;border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:12px}
+.rt-result .rt-lab{font-size:.9rem;opacity:.8}
+.rt-result .rt-val{font-size:1.5rem;font-weight:800;font-variant-numeric:tabular-nums}
+.rt-counts{font-size:.95rem;margin:8px 0}
+.rt-speeds{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:10px 0}
+.rt-speeds select,.rt-speeds input[type=number]{min-width:90px}
+.rt-presets{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+.rt-presets button{cursor:pointer}
+.rt-work{background:rgba(0,0,0,.05);border-radius:10px;padding:12px;margin:10px 0;font-size:.95rem}
+.rt-work ol{margin:6px 0 0 18px}
+.rt-label-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0}
+.rt-label-row code{font-size:1.1rem;background:rgba(0,0,0,.07);padding:4px 10px;border-radius:6px}
+.rt-passage{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:14px;line-height:1.8;font-size:1.05rem;margin:10px 0}
+.rt-test-out{font-size:1.2rem;font-weight:700;margin:8px 0}
+.rt-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:10px 0}
+.rt-grid label{display:flex;flex-direction:column;gap:4px;font-size:.9rem}
+.rt-grid input{width:100%}
+</style>
+</head>
+
+<body class="stc-app">
+  <header class="stc-header">
+    <a class="stc-brand" href="/es/" aria-label="inicio de la calculadora de tiempo de habla"><span class="stc-brand-mark" aria-hidden="true">S</span><span>speechtimercalculator<span class="stc-brand-light">.com</span></span></a>
+    <div class="stc-header-actions"><details class="stc-lang-menu"><summary aria-label="Idioma"><span aria-hidden="true">🌐</span> ES <span class="stc-lang-arrow" aria-hidden="true">▾</span></summary><div class="stc-lang-list"><a href="/tools/reading-time-calculator/">English</a><a href="/hi/tools/reading-time-calculator/">हिन्दी</a><a href="/de/tools/reading-time-calculator/">Deutsch</a><a href="/es/tools/reading-time-calculator/" aria-current="true">Español</a><a href="/pt/tools/reading-time-calculator/">Português</a></div></details><button class="stc-theme-toggle" id="themeToggle" type="button" aria-label="Cambiar a modo oscuro" aria-pressed="false"><span class="stc-theme-icon" aria-hidden="true">☾</span><span class="stc-theme-label">Oscuro</span></button></div>
+  </header>
+
+  <main class="stc-page">
+    <nav class="stc-breadcrumb" aria-label="Breadcrumb"><a href="/es/">Inicio</a><span aria-hidden="true">/</span><a href="/es/">Herramientas</a><span aria-hidden="true">/</span><span aria-current="page">Calculadora de tiempo de lectura</span></nav>
+    <h1 id="page-title">Calculadora de tiempo de lectura</h1>
+    <p class="stc-updated">Speech Time Calculator · Gratis · 100 % privado · Sin registro</p>
+
+    <section class="stc-card stc-silo-calc rt-tool" id="rtTool" aria-labelledby="tool-heading">
+      <div class="stc-card-heading"><h2 id="tool-heading">Calculadora de tiempo de lectura</h2><span class="stc-private-tag"><span aria-hidden="true">●</span> Funciona en tu navegador</span></div>
+
+      <div class="rt-modes" role="tablist" aria-label="Elige qué medir">
+        <button type="button" class="stc-button stc-button-soft rt-mode-on" id="rtMode-text" data-mode="text">Pegar texto</button>
+        <button type="button" class="stc-button stc-button-soft" id="rtMode-words" data-mode="words">Escribir número de palabras</button>
+        <button type="button" class="stc-button stc-button-soft" id="rtMode-book" data-mode="book">Modo libro</button>
+      </div>
+
+      <div id="rtPanel-text">
+        <label for="rtText"><strong>Tu texto</strong></label>
+        <textarea id="rtText" rows="6" style="width:100%" placeholder="Pega aquí tu artículo, ensayo, capítulo o discurso…"></textarea>
+        <p class="rt-counts" id="rtCounts">0 palabras · 0 caracteres · 0 frases · 0 párrafos</p>
+        <p><button type="button" class="stc-button stc-button-soft" id="rtSample">Probar un texto de ejemplo</button>
+        <button type="button" class="stc-button stc-button-soft" id="rtClear">Limpiar</button>
+        <label class="stc-button stc-button-soft" for="rtFile" style="cursor:pointer">Abrir un archivo</label>
+        <input type="file" id="rtFile" accept=".txt,.md,.markdown,.html,.htm" style="display:none"></p>
+        <p class="stc-silo-readout">Abre un archivo .txt, .md o .html y su texto se cuenta en tu navegador. Nada se sube ni se guarda.</p>
+      </div>
+
+      <div id="rtPanel-words" style="display:none">
+        <label class="stc-silo-field" for="rtWordsIn"><span>Número de palabras</span><input type="number" id="rtWordsIn" min="0" max="10000000" placeholder="1000"></label>
+      </div>
+
+      <div id="rtPanel-book" style="display:none">
+        <div class="rt-grid">
+          <label>Páginas del libro<input type="number" id="rtPages" min="0" max="100000" placeholder="300"></label>
+          <label>Palabras por página<input type="number" id="rtWpp" min="50" max="1000" value="275"></label>
+          <label>Minutos que lees al día<input type="number" id="rtPerDay" min="0" max="1440" placeholder="30"></label>
+        </div>
+        <p class="rt-counts">Palabras totales: <strong id="rtBookWords">–</strong> · Tiempo total de lectura: <strong id="rtBookTime">–</strong> · Días para terminar: <strong id="rtBookDays">–</strong></p>
+        <p class="stc-silo-readout" id="rtBookPlan"></p>
+      </div>
+
+      <div class="rt-results">
+        <div class="rt-result"><div class="rt-lab">Tiempo de lectura (en silencio)</div><div class="rt-val" id="rtReadOut">–</div><div class="rt-lab"><span id="rtReadWpmOut">230 PPM</span></div></div>
+        <div class="rt-result"><div class="rt-lab">Tiempo de habla (en voz alta)</div><div class="rt-val" id="rtSpeakOut">–</div><div class="rt-lab"><span id="rtSpeakWpmOut">130 PPM</span></div></div>
+      </div>
+
+      <div class="rt-label-row"><span>Etiqueta de min de lectura:</span><code id="rtMinLabel">–</code><button type="button" class="stc-button stc-button-soft" id="rtCopyLabel">Copiar etiqueta</button><span id="rtCopyOut" role="status"></span></div>
+
+      <h3>Tu velocidad de lectura (palabras por minuto)</h3>
+      <div class="rt-speeds">
+        <input class="stc-range" id="rtReadSlider" type="range" min="50" max="1000" step="5" value="230" style="flex:1;min-width:160px" aria-label="Tu velocidad de lectura (palabras por minuto)">
+        <input type="number" id="rtReadSpeed" min="50" max="1000" value="230" aria-label="Tu velocidad de lectura (palabras por minuto)">
+      </div>
+      <div class="rt-presets"><button type="button" class="stc-button stc-button-soft" data-read-speed="150">Lento · 150</button><button type="button" class="stc-button stc-button-soft" data-read-speed="200">Con calma · 200</button><button type="button" class="stc-button stc-button-soft" data-read-speed="230">Nuestra base · 230</button><button type="button" class="stc-button stc-button-soft" data-read-speed="238">Adulto medio · 238</button><button type="button" class="stc-button stc-button-soft" data-read-speed="260">Ficción · 260</button><button type="button" class="stc-button stc-button-soft" data-read-speed="300">Rápido · 300</button><button type="button" class="stc-button stc-button-soft" data-read-speed="450">Lectura rápida · 450</button></div>
+
+      <h3>Tu velocidad al hablar (palabras por minuto)</h3>
+      <div class="rt-speeds">
+        <input class="stc-range" id="rtSpeakSlider" type="range" min="50" max="400" step="5" value="130" style="flex:1;min-width:160px" aria-label="Tu velocidad al hablar (palabras por minuto)">
+        <input type="number" id="rtSpeakSpeed" min="50" max="400" value="130" aria-label="Tu velocidad al hablar (palabras por minuto)">
+      </div>
+      <div class="rt-presets"><button type="button" class="stc-button stc-button-soft" data-speak-speed="130">Relajado · 130</button><button type="button" class="stc-button stc-button-soft" data-speak-speed="140">Presentación · 140</button><button type="button" class="stc-button stc-button-soft" data-speak-speed="150">Ágil · 150</button><button type="button" class="stc-button stc-button-soft" data-speak-speed="183">Leer en voz alta · 183</button></div>
+
+      <h3>Mostrar el cálculo</h3>
+      <div class="rt-work"><ol id="rtWorkList"><li>Pega un texto o escribe un número de palabras y el cálculo aparecerá aquí.</li></ol></div>
+
+      <h3>Tu texto a distintas velocidades</h3>
+      <div class="stc-table-wrap"><table class="stc-reference-table stc-silo-table-el"><thead><tr><th scope="col">Lector</th><th scope="col">Tiempo para tu texto</th></tr></thead><tbody id="rtSpeedBody"></tbody></table></div>
+      <p class="stc-silo-footnote">El mismo texto, distintas velocidades. Hablar siempre es más lento que leer en silencio: un discurso a 130 palabras por minuto tarda casi el doble que leer las mismas palabras en silencio a 230.</p>
+
+      <h3>De minutos a palabras — al revés</h3>
+      <div class="rt-speeds"><label>Tiempo de lectura objetivo (minutos) <input type="number" id="rtTargetMin" min="0" max="10000" step="0.5" placeholder="5"></label><span>Palabras que necesitas a tu velocidad de lectura: <strong id="rtReverseOut">–</strong></span></div>
+
+      <h3>Mide tu propia velocidad de lectura</h3>
+      <p>La mayoría de las calculadoras adivinan tu velocidad. Esta la mide. Pulsa Empezar, lee el pasaje a tu ritmo normal y pulsa “Terminé de leer” al llegar al final. Después usa tu velocidad real en cada estimación de esta página.</p>
+      <div class="rt-passage" id="rtPassageText"></div>
+      <p><button type="button" class="stc-button stc-button-primary" id="rtTestStart">Empezar a leer</button>
+      <button type="button" class="stc-button stc-button-outline" id="rtTestDone" disabled>Terminé de leer</button>
+      <button type="button" class="stc-button stc-button-soft" id="rtUseSpeed" style="display:none">Usar esta velocidad</button></p>
+      <p class="rt-test-out" id="rtTestOut" role="status"></p>
+
+      <p><a class="stc-button stc-button-outline" href="/es/tools/speech-timer/">Cronometrar este texto como discurso →</a></p>
+    </section>
+
+    <section class="stc-page-card stc-silo-answer" aria-labelledby="answer-heading">
+      <h2 id="answer-heading">La respuesta corta</h2>
+      <p>Un texto de 1.000 palabras tarda unos <strong>4 minutos 21 segundos</strong> en leerse en silencio a 230 palabras por minuto, y unos <strong>7 minutos 42 segundos</strong> en decirse en voz alta a 130 palabras por minuto. Pega tu texto arriba y obtendrás el tiempo exacto para tus palabras, a tu ritmo.</p>
+      <p>La cuenta es sencilla: palabras divididas por velocidad dan minutos. Lo difícil es conocer tu velocidad, así que esta página te permite medirla en un pasaje real y luego usa tu número en cada estimación. También muestra el tiempo de habla junto al de lectura, un modo libro con los días hasta terminar y una etiqueta de “min de lectura” que puedes copiar directamente en una entrada de blog.</p>
+    </section>
+
+    <section class="stc-silo-table stc-silo-matrix" aria-labelledby="table-heading">
+      <h2 id="table-heading">Tiempo de lectura por número de palabras</h2>
+      <div class="stc-table-wrap"><table class="stc-reference-table stc-silo-table-el"><thead><tr><th scope="col">Palabras</th><th scope="col">En silencio · 230 PPM</th><th scope="col">Media · 238 PPM</th><th scope="col">Ficción · 260 PPM</th><th scope="col">Hablado · 130 PPM</th></tr></thead>
+<tbody>
+<tr><th scope="row">100 palabras</th><td>26 s</td><td>25 s</td><td>23 s</td><td>46 s</td></tr>
+<tr><th scope="row">250 palabras</th><td>1 min 5 s</td><td>1 min 3 s</td><td>58 s</td><td>1 min 55 s</td></tr>
+<tr><th scope="row">500 palabras</th><td>2 min 10 s</td><td>2 min 6 s</td><td>1 min 55 s</td><td>3 min 51 s</td></tr>
+<tr><th scope="row">750 palabras</th><td>3 min 16 s</td><td>3 min 9 s</td><td>2 min 53 s</td><td>5 min 46 s</td></tr>
+<tr><th scope="row">1,000 palabras</th><td>4 min 21 s</td><td>4 min 12 s</td><td>3 min 51 s</td><td>7 min 42 s</td></tr>
+<tr><th scope="row">1,500 palabras</th><td>6 min 31 s</td><td>6 min 18 s</td><td>5 min 46 s</td><td>11 min 32 s</td></tr>
+<tr><th scope="row">2,000 palabras</th><td>8 min 42 s</td><td>8 min 24 s</td><td>7 min 42 s</td><td>15 min 23 s</td></tr>
+<tr><th scope="row">3,000 palabras</th><td>13 min 3 s</td><td>12 min 36 s</td><td>11 min 32 s</td><td>23 min 5 s</td></tr>
+<tr><th scope="row">5,000 palabras</th><td>21 min 44 s</td><td>21 min 1 s</td><td>19 min 14 s</td><td>38 min 28 s</td></tr>
+<tr><th scope="row">10,000 palabras</th><td>43 min 29 s</td><td>42 min 1 s</td><td>38 min 28 s</td><td>1 h 16 min 55 s</td></tr>
+<tr><th scope="row">80,000 palabras</th><td>5 h 47 min 50 s</td><td>5 h 36 min 8 s</td><td>5 h 7 min 42 s</td><td>10 h 15 min 23 s</td></tr>
+<tr><th scope="row">90,000 palabras</th><td>6 h 31 min 18 s</td><td>6 h 18 min 9 s</td><td>5 h 46 min 9 s</td><td>11 h 32 min 18 s</td></tr>
+</tbody></table></div>
+      <p class="stc-silo-footnote">Todos los tiempos son palabras ÷ velocidad, redondeados al segundo más cercano. 230 palabras por minuto es la base de este sitio; 238 es la velocidad media de un adulto según la revisión de Brysbaert de 2019 de 190 estudios.</p>
+    </section>
+
+    <section class="stc-silo-table stc-silo-matrix" aria-labelledby="speeds-heading">
+      <h2 id="speeds-heading">¿Cuál es la velocidad media de lectura?</h2>
+      <div class="stc-table-wrap"><table class="stc-reference-table stc-silo-table-el"><thead><tr><th scope="col">Lector</th><th scope="col">Velocidad</th><th scope="col">Cuándo usarla</th></tr></thead>
+<tbody>
+<tr><th scope="row">Lectura lenta y cuidadosa</th><td>150 PPM</td><td>Texto técnico, estudio, un idioma nuevo</td></tr>
+<tr><th scope="row">Base con calma</th><td>200 PPM</td><td>La mayoría de blogs y artículos</td></tr>
+<tr><th scope="row">Base de nuestro sitio</th><td>230 PPM</td><td>La velocidad que este sitio usa en todas partes</td></tr>
+<tr><th scope="row">Adulto medio, no ficción (Brysbaert 2019)</th><td>238 PPM</td><td>La media de la investigación para adultos</td></tr>
+<tr><th scope="row">Ficción</th><td>260 PPM</td><td>Novelas e historias</td></tr>
+<tr><th scope="row">Lector rápido</th><td>300 PPM</td><td>Lectura ligera, temas conocidos</td></tr>
+<tr><th scope="row">Lectura rápida superficial</th><td>450 PPM</td><td>Buscar ideas clave, sin entenderlo todo</td></tr>
+<tr><th scope="row">Leer en voz alta</th><td>183 PPM</td><td>Leer en voz alta a ritmo normal</td></tr>
+<tr><th scope="row">Hablar, presentación</th><td>130 PPM</td><td>Discursos, charlas y guiones de vídeo</td></tr>
+</tbody></table></div>
+      <p class="stc-silo-footnote">La mayoría de los adultos lee no ficción entre 175 y 300 palabras por minuto. Un texto difícil, un idioma nuevo o un estudio cuidadoso pueden reducir tu velocidad a la mitad, y hojear puede duplicarla — a costa de la comprensión.</p>
+    </section>
+
+    <section class="stc-page-card stc-silo-tips" aria-labelledby="how-heading">
+      <h2 id="how-heading">Cómo calcular el tiempo de lectura</h2>
+      <ol>
+<li><strong>Pega tu texto o escribe un número de palabras.</strong> El recuento de palabras y los dos tiempos se actualizan mientras escribes — no hay que pulsar ningún botón. También puedes abrir un archivo .txt o .md, o cambiar al modo libro y escribir las páginas.</li>
+<li><strong>Elige una velocidad o mide la tuya.</strong> Los ajustes cubren lectores lentos, al adulto medio y a lectores rápidos. Si no conoces tu velocidad, haz el test de velocidad de abajo: un pasaje cronometrado te da tu número real.</li>
+<li><strong>Lee las dos respuestas.</strong> El tiempo de lectura en silencio es para lectores; el tiempo de habla es para discursos, vídeos y audio. Las mismas 1.000 palabras tardan 4 minutos 21 segundos en leerse y 7 minutos 42 segundos en decirse.</li>
+<li><strong>Copia la etiqueta de “min de lectura” para tu blog.</strong> Redondea el tiempo exacto hasta el siguiente minuto completo, como lo muestran Medium y la mayoría de los blogs.</li>
+<li><strong>Para un libro, usa el modo libro.</strong> Escribe las páginas y cuántos minutos lees al día, y la página te dirá el tiempo total, cuántos días tardas y cuántas páginas al día significa eso.</li>
+      </ol>
+    </section>
+
+    <section class="stc-page-card stc-silo-tips" aria-labelledby="why-heading">
+      <h2 id="why-heading">Por qué esta es la mejor calculadora gratuita de tiempo de lectura</h2>
+      <ul>
+<li><strong>Una herramienta, tres respuestas.</strong> Tiempo de lectura en silencio, tiempo de habla y un enlace que cronometra el mismo texto como discurso: ninguna otra calculadora gratuita del top 10 te da las tres en un solo lugar.</li>
+<li><strong>Mide tu velocidad real.</strong> Todas las demás calculadoras adivinan, normalmente 200 o 238 palabras por minuto. Esta te cronometra en un pasaje real y usa tu número, así que la estimación se ajusta a ti, no a un desconocido medio.</li>
+<li><strong>Modo libro con un plan real.</strong> Las páginas y los minutos al día se convierten en un tiempo total, un número de días y un plan de páginas por día. Solo un competidor tiene modo libro, y ninguno te da el plan diario.</li>
+<li><strong>Los archivos se quedan en tu dispositivo.</strong> Abre un archivo .txt, .md o .html y se cuenta en tu navegador. Nada se sube, nada se guarda y no hay registro.</li>
+<li><strong>Muestra el cálculo.</strong> Cada resultado viene con la cuenta — palabras ÷ velocidad = minutos — así puedes comprobarlo tú mismo en lugar de confiar en una caja negra.</li>
+<li><strong>Una etiqueta de min de lectura, lista para copiar.</strong> Los blogueros obtienen la etiqueta redondeada con un clic, como la muestra Medium.</li>
+<li><strong>Cinco idiomas desde el primer día.</strong> Todas las calculadoras de arriba solo están en inglés. Esta funciona en inglés, hindi, alemán, español y portugués, con los mismos números en los cinco.</li>
+      </ul>
+    </section>
+
+    <section class="stc-page-card stc-silo-tips" aria-labelledby="works-heading">
+      <h2 id="works-heading">Funciona con tus otras herramientas de tiempo</h2>
+      <ul>
+<li><strong>Calculadora de tiempo de discurso.</strong> Si el texto es un discurso, el <a href="/es/tools/speech-timer/">temporizador de discursos</a> lo cronometra en vivo con señales verde, amarilla y roja: pega las mismas palabras allí y practica.</li>
+<li><strong>Temporizador de presentaciones.</strong> Para diapositivas y charlas, el <a href="/es/tools/presentation-timer/">temporizador de presentaciones</a> convierte el mismo guion en una charla cronometrada con campanas, oradores y teleprompter.</li>
+<li><strong>Cualquier número de palabras, cualquier duración.</strong> La <a href="/es/">calculadora de tiempo de discurso</a> de la página principal convierte cualquier número de palabras en minutos: 130 palabras por minuto al hablar y 230 en lectura silenciosa.</li>
+      </ul>
+    </section>
+
+    <section class="stc-silo-related" aria-labelledby="related-heading"><h2 id="related-heading">Guías relacionadas de duración de discursos</h2><ul class="stc-related-list"><li><a href="/es/tools/speech-timer/">Temporizador de discursos</a><span>herramienta gratuita · señales y partes</span></li>
+<li><a href="/es/tools/presentation-timer/">Temporizador de presentaciones</a><span>herramienta gratuita · campanas y teleprompter</span></li>
+<li><a href="/es/minutes/5-minute-speech/">Discurso de 5 minutos</a><span>650 palabras</span></li>
+<li><a href="/es/minutes/10-minute-speech/">Discurso de 10 minutos</a><span>1.300 palabras</span></li>
+<li><a href="/es/words/500-words/">Discurso de 500 palabras</a><span>3 min 51 s</span></li>
+<li><a href="/es/">Calculadora de tiempo de discurso</a><span>cualquier número de palabras</span></li></ul></section>
+
+    <section class="stc-faq stc-silo-faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">Preguntas frecuentes sobre la calculadora de tiempo de lectura</h2>
+<details open><summary><h3 class="stc-faq-q">¿Cómo se calcula el tiempo de lectura?</h3></summary><p>Cuenta las palabras, divídelas por tu velocidad de lectura en palabras por minuto y multiplica por 60 para obtener segundos. Un texto de 1.000 palabras a 230 palabras por minuto es 1.000 ÷ 230 = 4,35 minutos, es decir, 4 minutos 21 segundos. Esta página muestra cada paso en “Mostrar el cálculo”.</p></details>
+<details open><summary><h3 class="stc-faq-q">¿Cuál es la velocidad media de lectura?</h3></summary><p>Una gran revisión de 190 estudios de 2019, de Marc Brysbaert, encontró que los adultos leen inglés en silencio a unas 238 palabras por minuto en no ficción y 260 en ficción, y en voz alta a unas 183. La mayoría de los adultos está entre 175 y 300 palabras por minuto. Esta página usa 230 como base, la misma velocidad que el resto de este sitio.</p></details>
+<details open><summary><h3 class="stc-faq-q">¿Cuánto se tarda en leer 1.000 palabras?</h3></summary><p>Unos 4 minutos 21 segundos en silencio a 230 palabras por minuto, o 4 minutos 12 segundos a la velocidad media de un adulto de 238. Leer las mismas 1.000 palabras en voz alta tarda unos 5 minutos 28 segundos, y decirlas como discurso unos 7 minutos 42 segundos.</p></details>
+<details open><summary><h3 class="stc-faq-q">¿Cuántas palabras son una lectura de 5 minutos?</h3></summary><p>Unas 1.150 palabras a 230 palabras por minuto, o 1.190 palabras a la velocidad media de un adulto de 238. Una lectura de 10 minutos son unas 2.300 palabras a 230, o 2.380 a 238. Escribe cualquier tiempo objetivo en el cuadro de “De minutos a palabras” de arriba para obtener el número exacto a tu velocidad.</p></details>
+<details open><summary><h3 class="stc-faq-q">¿Cuánto se tarda en leer un libro?</h3></summary><p>Una novela típica de 300 páginas tiene unas 82.500 palabras (300 páginas × 275 palabras por página), que tardan unas 5 horas 59 minutos de lectura silenciosa a 230 palabras por minuto. Una novela de 90.000 palabras tarda unas 6 horas 31 minutos. Usa el modo libro de arriba: escribe las páginas y tus minutos al día, y te dirá los días para terminar y las páginas al día.</p></details>
+<details open><summary><h3 class="stc-faq-q">¿Coincidirá mi tiempo de lectura con la estimación de Medium?</h3></summary><p>No exactamente. Medium usa unas 265 palabras por minuto y añade unos segundos por cada imagen, así que su etiqueta suele ser más corta que una cifra exacta de palabras ÷ velocidad. Ghost usa 275 palabras por minuto y añade 12 segundos por la primera imagen. Esta página da el tiempo exacto a la velocidad que elijas, y la etiqueta de “min de lectura” lo redondea hacia arriba como hacen los blogs.</p></details>
+<details open><summary><h3 class="stc-faq-q">¿Puedo obtener el tiempo de lectura de un PDF o un documento de Word?</h3></summary><p>Abre un archivo .txt, .md o .html con el botón “Abrir un archivo” y se cuenta en tu navegador, nunca se sube. Los archivos de Word y PDF aún no se leen directamente: para ellos, copia el texto en el cuadro o escribe el número de palabras de tu documento. El resultado es el mismo de cualquier forma.</p></details>
+    </section>
+
+    <section class="stc-page-card stc-silo-cta">
+      <h2>Conoce tu tiempo antes de empezar a leer</h2>
+      <p>Pega un texto, mide tu velocidad y lee con un número en el que puedes confiar. Si el texto es un discurso, el <a href="/es/tools/speech-timer/">temporizador de discursos</a> lo cronometrará en vivo, y la <a href="/es/">calculadora de tiempo de discurso</a> convierte cualquier número de palabras en minutos.</p>
+    </section>
+</main>
+
+  <footer class="stc-footer"><a class="stc-brand" href="/es/"><span class="stc-brand-mark" aria-hidden="true">S</span><span>speechtimercalculator<span class="stc-brand-light">.com</span></span></a><nav class="stc-footer-links" aria-label="Pie de página"><a href="/about.html">Quiénes somos</a><a href="/contact.html">Contacto</a><a href="/terms.html">Términos y condiciones</a></nav><span>Timing sencillo para las palabras que importan.</span><a class="stc-footer-top" href="#page-title">Volver arriba ↑</a><span class="stc-footer-trust">Creado y revisado por <a href="https://github.com/22066ayushkumar-jpg" rel="me noopener" target="_blank">Chetan Kumar</a> (arquitecto de herramientas digitales e investigador de tiempos de oratoria) · Referencias de ritmo verificadas con guías estándar de retórica y Toastmasters WPM.</span></footer>
+
+  <script>
+  (function () {
+    var root = document.documentElement;
+    var toggle = document.getElementById('themeToggle');
+    var meta = document.getElementById('themeColorMeta');
+    var labels = {
+  "dark": "Oscuro",
+  "light": "Claro",
+  "ariaDark": "Cambiar a modo oscuro",
+  "ariaLight": "Cambiar a modo claro"
+};
+    function applyTheme(isDark) {
+      root.dataset.theme = isDark ? 'dark' : 'light';
+      root.style.colorScheme = isDark ? 'dark' : 'light';
+      if (meta) meta.content = isDark ? '#000000' : '#f7f8f7';
+      if (!toggle) return;
+      toggle.setAttribute('aria-pressed', String(isDark));
+      toggle.setAttribute('aria-label', isDark ? labels.ariaLight : labels.ariaDark);
+      toggle.querySelector('.stc-theme-icon').textContent = isDark ? '☀' : '☾';
+      toggle.querySelector('.stc-theme-label').textContent = isDark ? labels.light : labels.dark;
+    }
+    applyTheme(root.dataset.theme === 'dark');
+    if (toggle) toggle.addEventListener('click', function () {
+      var isDark = root.dataset.theme !== 'dark';
+      applyTheme(isDark);
+      try { localStorage.setItem('stc-theme', isDark ? 'dark' : 'light'); } catch (e) {}
+    });
+
+    var L10N = {
+  "thousands": ".",
+  "words": "palabras",
+  "wordOne": "palabra",
+  "wpmUnit": "{wpm} WPM"
+};
+    var BUFFER = 0.85;
+    var scenario = document.getElementById('siloScenario');
+    var wordsInput = document.getElementById('siloWords');
+    var wordsOut = document.getElementById('siloWordsOut');
+    var wpmInput = document.getElementById('siloWpm');
+    var wpmOut = document.getElementById('siloWpmOut');
+    var budgetOut = document.getElementById('siloBudgetOut');
+    var budgetLabel = document.getElementById('siloBudgetLabel');
+    var rawOut = document.getElementById('siloRawOut');
+    var bufferOut = document.getElementById('siloBufferOut');
+    var silentOut = document.getElementById('siloSilentOut');
+    var laughsToggle = document.getElementById('siloLaughs');
+    function group(digits) { return digits.replace(/\B(?=(\d{3})+(?!\d))/g, L10N.thousands); }
+    function words(n) {
+      var value = Math.round(n);
+      return group(String(value)) + ' ' + (value === 1 ? L10N.wordOne : L10N.words);
+    }
+    function fmt(sec) {
+      var m = Math.floor(sec / 60); var s = Math.round(sec % 60);
+      if (s === 60) { m += 1; s = 0; }
+      return m + ' min ' + s + ' sec';
+    }
+    function update(fromScenario) {
+      var wc = Math.min(2000, Math.max(50, parseInt(wordsInput.value, 10) || 520));
+      var rate = Math.min(250, Math.max(60, parseInt(wpmInput.value, 10) || 130));
+      wordsOut.textContent = words(wc);
+      wpmOut.textContent = L10N.wpmUnit.replace(/\{(\w+)\}/g, function () { return rate; });
+      var raw = wc / rate * 60;
+      var buf = wc / (rate * BUFFER) * 60;
+      rawOut.textContent = fmt(raw);
+      bufferOut.textContent = fmt(buf);
+      silentOut.textContent = fmt(wc / 230 * 60);
+      if (laughsToggle.checked) {
+        budgetOut.textContent = fmt(buf);
+        budgetLabel.textContent = 'Tiempo en escena (con risas y pausas)';
+      } else {
+        budgetOut.textContent = fmt(raw);
+        budgetLabel.textContent = 'Tiempo de habla';
+      }
+      if (!fromScenario) {
+        var match = scenario.querySelector('option[value="' + rate + '"]');
+        scenario.value = match ? String(rate) : 'custom';
+      }
+    }
+    scenario.addEventListener('change', function () {
+      if (scenario.value !== 'custom') wpmInput.value = scenario.value;
+      update(true);
+    });
+    wordsInput.addEventListener('input', function () { update(false); });
+    wpmInput.addEventListener('input', function () { update(false); });
+    laughsToggle.addEventListener('change', function () { update(false); });
+    update(true);
+  })();
+</script>
+<script>window.RT_L10N = {"words": "palabras", "chars": "caracteres", "sentences": "frases", "paragraphs": "párrafos", "wpm": "PPM", "uH": "h", "uMin": "min", "uSec": "s", "minRead": "min de lectura", "copied": "¡Copiado!", "days": "días", "work1": "Tienes {w} palabras y lees a {s} palabras por minuto.", "work2": "{w} ÷ {s} = {m} minutos.", "work3": "Eso son {t} de lectura en silencio.", "workEmpty": "Pega un texto o escribe un número de palabras y el cálculo aparecerá aquí.", "speedNames": {"130": "Hablar · 130", "150": "Lento · 150", "183": "Leer en voz alta · 183", "200": "Con calma · 200", "230": "Nuestra base · 230", "238": "Adulto medio · 238", "260": "Ficción · 260", "300": "Rápido · 300", "450": "Lectura rápida · 450"}, "planText": "Lee {m} minutos al día y terminarás en {d} días: unas {p} páginas al día.", "sampleText": "Leer es una habilidad silenciosa que la mayoría aprendimos de niños y luego dejamos de pensar en ella. Leemos menús, mensajes, informes y libros, y suponemos que nuestra velocidad se mantiene igual. No es así. Una historia sencilla avanza más rápido que un informe denso, y un tema nuevo nos frena. La única forma honesta de conocer tu velocidad es cronometrarte en una página real. Lee este pasaje a tu ritmo normal, pulsa el botón al terminar, y la herramienta te dirá a qué velocidad lees. Luego usa ese número en cada estimación de esta página.", "testPassage": "Leer es una habilidad silenciosa que la mayoría aprendimos de niños y luego dejamos de pensar en ella. Leemos menús, mensajes, informes y libros, y suponemos que nuestra velocidad se mantiene igual. No es así. Una historia sencilla avanza más rápido que un informe denso, y un tema nuevo nos frena. La única forma honesta de conocer tu velocidad es cronometrarte en una página real. Lee este pasaje a tu ritmo normal, pulsa el botón al terminar, y la herramienta te dirá a qué velocidad lees. Luego usa ese número en cada estimación de esta página.", "testRunning": "Leyendo… pulsa “Terminé de leer” cuando llegues al final.", "testDone": "Lees a {w} PPM. El pasaje tardó {t}."};</script><script>
+(function () {
+  var L = window.RT_L10N;
+  function $(id) { return document.getElementById(id); }
+  function fmt(sec) {
+    sec = Math.max(0, Math.round(sec));
+    if (sec < 60) return sec + ' ' + L.uSec;
+    var m = Math.floor(sec / 60), s = sec % 60;
+    if (m < 60) return s ? m + ' ' + L.uMin + ' ' + s + ' ' + L.uSec : m + ' ' + L.uMin;
+    var h = Math.floor(m / 60); m = m % 60;
+    var out = h + ' ' + L.uH + ' ' + m + ' ' + L.uMin;
+    return s ? out + ' ' + s + ' ' + L.uSec : out;
+  }
+  function fmtNum(n) { return n.toLocaleString('en-US'); }
+  function countText(t) {
+    var words = t.trim() ? t.trim().split(/\s+/).length : 0;
+    var sents = (t.match(/[^.!?]+[.!?]+["'\)\]]*\s*/g) || []).length;
+    if (!sents && words > 0) sents = 1;
+    var paras = t.trim() ? t.split(/\n\s*\n|\r\n\s*\r\n/).filter(function (p) { return p.trim(); }).length : 0;
+    if (!paras && words > 0) paras = 1;
+    return { words: words, chars: t.length, sents: sents, paras: paras };
+  }
+  var mode = 'text';
+  var state = { words: 0, readWpm: 230, speakWpm: 130, testStart: 0, testTimer: null, testWords: 0 };
+  function activeWords() {
+    if (mode === 'text') return countText($('rtText').value).words;
+    if (mode === 'words') return parseInt($('rtWordsIn').value, 10) || 0;
+    var pages = parseFloat($('rtPages').value) || 0;
+    var wpp = parseInt($('rtWpp').value, 10) || 275;
+    return Math.round(pages * wpp);
+  }
+  function update() {
+    var w = activeWords();
+    state.words = w;
+    var c = countText($('rtText').value);
+    $('rtCounts').textContent = fmtNum(c.words) + ' ' + L.words + ' · ' + fmtNum(c.chars) + ' ' + L.chars + ' · ' + c.sents + ' ' + L.sentences + ' · ' + c.paras + ' ' + L.paragraphs;
+    var readSec = w > 0 ? w / state.readWpm * 60 : 0;
+    var speakSec = w > 0 ? w / state.speakWpm * 60 : 0;
+    $('rtReadOut').textContent = w ? fmt(readSec) : '–';
+    $('rtSpeakOut').textContent = w ? fmt(speakSec) : '–';
+    $('rtReadWpmOut').textContent = state.readWpm + ' ' + L.wpm;
+    $('rtSpeakWpmOut').textContent = state.speakWpm + ' ' + L.wpm;
+    var minRead = w ? Math.max(1, Math.ceil(readSec / 60)) : 0;
+    $('rtMinLabel').textContent = w ? minRead + ' ' + L.minRead : '–';
+    var work = $('rtWorkList');
+    if (w) {
+      work.innerHTML = '<li>' + L.work1.replace('{w}', fmtNum(w)).replace('{s}', state.readWpm) + '</li>'
+        + '<li>' + L.work2.replace('{w}', fmtNum(w)).replace('{s}', state.readWpm).replace('{m}', (w / state.readWpm).toFixed(2)) + '</li>'
+        + '<li>' + L.work3.replace('{t}', fmt(readSec)) + '</li>';
+    } else { work.innerHTML = '<li>' + L.workEmpty + '</li>'; }
+    var tbl = $('rtSpeedBody');
+    tbl.innerHTML = '';
+    [130, 150, 183, 200, 230, 238, 260, 300, 450].forEach(function (s) {
+      var tr = document.createElement('tr');
+      var lab = L.speedNames[s] || (s + ' ' + L.wpm);
+      tr.innerHTML = '<td>' + lab + '</td><td>' + (w ? fmt(w / s * 60) : '–') + '</td>';
+      tbl.appendChild(tr);
+    });
+    var tgt = parseFloat($('rtTargetMin').value) || 0;
+    $('rtReverseOut').textContent = tgt > 0 ? fmtNum(Math.round(tgt * state.readWpm)) + ' ' + L.words : '–';
+    if (mode === 'book') {
+      var pages = parseFloat($('rtPages').value) || 0;
+      var wpp = parseInt($('rtWpp').value, 10) || 275;
+      var perDay = parseFloat($('rtPerDay').value) || 0;
+      var total = Math.round(pages * wpp);
+      $('rtBookWords').textContent = fmtNum(total) + ' ' + L.words;
+      $('rtBookTime').textContent = total ? fmt(total / state.readWpm * 60) : '–';
+      var days = (total > 0 && perDay > 0) ? Math.ceil(total / state.readWpm / perDay) : 0;
+      $('rtBookDays').textContent = days ? days + ' ' + L.days : '–';
+      $('rtBookPlan').textContent = days ? L.planText.replace('{d}', days).replace('{m}', perDay).replace('{p}', Math.ceil(pages / days)) : '';
+    }
+  }
+  function setMode(m) {
+    mode = m;
+    ['text', 'words', 'book'].forEach(function (k) {
+      $('rtPanel-' + k).style.display = k === m ? '' : 'none';
+      $('rtMode-' + k).classList.toggle('rt-mode-on', k === m);
+    });
+    update();
+  }
+  function setReadSpeed(v) { state.readWpm = v; $('rtReadSpeed').value = v; $('rtReadSlider').value = v; update(); }
+  function setSpeakSpeed(v) { state.speakWpm = v; $('rtSpeakSpeed').value = v; $('rtSpeakSlider').value = v; update(); }
+  document.querySelectorAll('[data-mode]').forEach(function (b) {
+    b.addEventListener('click', function () { setMode(b.getAttribute('data-mode')); });
+  });
+  $('rtText').addEventListener('input', update);
+  $('rtWordsIn').addEventListener('input', update);
+  ['rtPages', 'rtWpp', 'rtPerDay'].forEach(function (id) { $(id).addEventListener('input', update); });
+  $('rtTargetMin').addEventListener('input', update);
+  $('rtReadSpeed').addEventListener('change', function () { var v = parseInt(this.value, 10); if (v >= 50 && v <= 1000) setReadSpeed(v); });
+  $('rtReadSlider').addEventListener('input', function () { setReadSpeed(parseInt(this.value, 10)); });
+  $('rtSpeakSpeed').addEventListener('change', function () { var v = parseInt(this.value, 10); if (v >= 50 && v <= 400) setSpeakSpeed(v); });
+  $('rtSpeakSlider').addEventListener('input', function () { setSpeakSpeed(parseInt(this.value, 10)); });
+  document.querySelectorAll('[data-read-speed]').forEach(function (b) {
+    b.addEventListener('click', function () { setReadSpeed(parseInt(b.getAttribute('data-read-speed'), 10)); });
+  });
+  document.querySelectorAll('[data-speak-speed]').forEach(function (b) {
+    b.addEventListener('click', function () { setSpeakSpeed(parseInt(b.getAttribute('data-speak-speed'), 10)); });
+  });
+  $('rtSample').addEventListener('click', function () {
+    setMode('text');
+    $('rtText').value = L.sampleText;
+    update();
+    $('rtText').focus();
+  });
+  $('rtClear').addEventListener('click', function () { $('rtText').value = ''; $('rtWordsIn').value = ''; update(); });
+  $('rtCopyLabel').addEventListener('click', function () {
+    var txt = $('rtMinLabel').textContent;
+    if (!txt || txt === '–') return;
+    var done = function () { $('rtCopyOut').textContent = L.copied; setTimeout(function () { $('rtCopyOut').textContent = ''; }, 2500); };
+    if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(txt).then(done, done); }
+    else { var ta = document.createElement('textarea'); ta.value = txt; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch (e) {} document.body.removeChild(ta); done(); }
+  });
+  $('rtFile').addEventListener('change', function () {
+    var f = this.files && this.files[0];
+    if (!f) return;
+    var r = new FileReader();
+    r.onload = function () {
+      var txt = String(r.result || '');
+      txt = txt.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+      setMode('text');
+      $('rtText').value = txt.trim().slice(0, 200000);
+      update();
+    };
+    r.readAsText(f);
+  });
+  var testPassage = $('rtPassageText');
+  testPassage.textContent = L.testPassage;
+  state.testWords = countText(L.testPassage).words;
+  $('rtTestStart').addEventListener('click', function () {
+    state.testStart = Date.now();
+    $('rtTestStart').disabled = true;
+    $('rtTestDone').disabled = false;
+    $('rtTestOut').textContent = L.testRunning;
+    state.testTimer = setInterval(function () {
+      $('rtTestOut').textContent = L.testRunning + ' · ' + fmt((Date.now() - state.testStart) / 1000);
+    }, 500);
+  });
+  $('rtTestDone').addEventListener('click', function () {
+    if (!state.testStart) return;
+    clearInterval(state.testTimer);
+    var secs = (Date.now() - state.testStart) / 1000;
+    var wpm = secs > 0 ? Math.round(state.testWords / secs * 60) : 0;
+    $('rtTestStart').disabled = false;
+    $('rtTestDone').disabled = true;
+    $('rtTestOut').textContent = L.testDone.replace('{w}', wpm).replace('{t}', fmt(secs));
+    $('rtUseSpeed').style.display = '';
+    $('rtUseSpeed').setAttribute('data-wpm', wpm);
+  });
+  $('rtUseSpeed').addEventListener('click', function () {
+    var wpm = parseInt(this.getAttribute('data-wpm'), 10);
+    if (wpm >= 50 && wpm <= 1000) setReadSpeed(wpm);
+  });
+  update();
+})();
+</script>
+</body>
+</html>
