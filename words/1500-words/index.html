@@ -127,6 +127,18 @@
   ]
 }
 </script>
+  <style>
+    .stc-silo-calc textarea{width:100%;box-sizing:border-box;min-height:150px;margin-top:10px;padding:12px 14px;border:1px solid var(--stc-line);border-radius:9px;background:var(--stc-panel-muted);color:var(--stc-ink);font:inherit;font-size:16px;line-height:1.55;resize:vertical}
+    .stc-silo-calc textarea:focus-visible{outline:2px solid var(--stc-accent);outline-offset:1px}
+    .slot-row{display:flex;align-items:center;gap:12px;margin-top:14px}
+    .slot-row label{font-weight:700;color:var(--stc-body);font-size:15px}
+    .slot-row input{width:110px;min-height:46px;padding:8px 10px;border:1px solid var(--stc-line);border-radius:8px;background:var(--stc-panel-muted);color:var(--stc-ink);font:inherit;font-size:19px;font-weight:750;text-align:center;font-variant-numeric:tabular-nums}
+    .slot-result{margin-top:16px;padding:16px 18px;border-radius:11px;background:var(--stc-accent-soft)}
+    .slot-big{font-size:clamp(30px,6vw,38px);line-height:1.1;font-weight:800;color:var(--stc-ink);font-variant-numeric:tabular-nums}
+    .slot-verdict{margin-top:6px;font-size:19px;line-height:1.4;font-weight:750;color:var(--stc-ink)}
+    .slot-verdict span{color:var(--stc-accent-strong)}
+    .slot-detail{margin-top:5px;font-size:14px;line-height:1.5;color:var(--stc-muted)}
+  </style>
 </head>
 <body class="stc-app">
   <header class="stc-header">
@@ -144,8 +156,12 @@
       <div class="stc-card-heading"><h2 id="calc-heading">Check your script against your slot</h2><span class="stc-private-tag"><span aria-hidden="true">●</span> Runs in your browser</span></div>
       <label class="stc-silo-field" for="slotPaste"><span>Paste your script. Leave it empty and we check 1,500 words. Notes in [brackets] and lines starting with # are not counted.</span></label>
       <textarea id="slotPaste" rows="6" placeholder="Paste your talk here…"></textarea>
-      <div class="stc-scenario-row"><label for="slotMinutes">Your slot, in minutes</label><input id="slotMinutes" type="number" min="1" max="120" step="1" value="10"></div>
-      <p class="stc-silo-readout" id="slotOut" aria-live="polite">Checking 1,500 words: 11 min 32 sec at 130 WPM, about 12 min 41 sec with pauses. A 10-minute slot holds 1,300 words, so cut 200 words.</p>
+      <div class="slot-row"><label for="slotMinutes">Your slot, in minutes</label><input id="slotMinutes" type="number" min="1" max="120" step="1" value="10"></div>
+      <div class="slot-result" aria-live="polite">
+        <div class="slot-big" id="slotBig">11 min 32 sec</div>
+        <div class="slot-verdict" id="slotVerdict">Cut <span>200 words</span> to fit a 10-minute slot.</div>
+        <div class="slot-detail" id="slotDetail">Checking 1,500 words at 130 WPM · about 12 min 41 sec with pauses · a 10-minute slot holds 1,300 words.</div>
+      </div>
     </section>
 
     <section class="stc-page-card stc-silo-tips" aria-labelledby="fit-heading">
@@ -271,20 +287,22 @@
 
     var paste = document.getElementById('slotPaste');
     var slotInput = document.getElementById('slotMinutes');
-    var out = document.getElementById('slotOut');
-    if (!paste || !slotInput || !out) return;
+    var big = document.getElementById('slotBig');
+    var verdict = document.getElementById('slotVerdict');
+    var detail = document.getElementById('slotDetail');
+    if (!paste || !slotInput || !big || !verdict || !detail) return;
     function update() {
       var counted = countWords(paste.value);
       var words = counted > 0 ? counted : 1500;
       var slot = Math.min(120, Math.max(1, parseFloat(slotInput.value) || 10));
       var check = slotCheck(words, slot);
-      var msg = (counted > 0 ? 'Your script: ' : 'Checking ') + words.toLocaleString('en-GB') + ' words: ' +
-        fmt(speakingSeconds(words)) + ' at 130 WPM, about ' + fmt(planSeconds(words)) + ' with pauses. ' +
-        'A ' + slot + '-minute slot holds ' + check.budget.toLocaleString('en-GB') + ' words';
-      if (check.diff > 0) msg += ', so cut ' + check.diff.toLocaleString('en-GB') + ' words.';
-      else if (check.diff < 0) msg += ', so you can add ' + (-check.diff).toLocaleString('en-GB') + ' words.';
-      else msg += ' — an exact fit, with no pause room.';
-      out.textContent = msg;
+      big.textContent = fmt(speakingSeconds(words));
+      if (check.diff > 0) verdict.innerHTML = 'Cut <span>' + check.diff.toLocaleString('en-GB') + ' words</span> to fit a ' + slot + '-minute slot.';
+      else if (check.diff < 0) verdict.innerHTML = 'Fits — you can add <span>' + (-check.diff).toLocaleString('en-GB') + ' words</span>.';
+      else verdict.textContent = 'Exact fit — with no pause room.';
+      detail.textContent = (counted > 0 ? 'Your script: ' : 'Checking ') + words.toLocaleString('en-GB') +
+        ' words at 130 WPM · about ' + fmt(planSeconds(words)) + ' with pauses · a ' + slot +
+        '-minute slot holds ' + check.budget.toLocaleString('en-GB') + ' words.';
     }
     paste.addEventListener('input', update);
     slotInput.addEventListener('input', update);
